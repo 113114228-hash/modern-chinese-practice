@@ -1,0 +1,708 @@
+=== slide 1 ===
+第七課 怎麼到飯店去？
+Dì     qī     kè        Zěnme   dào     fàndiàn    qù?
+=== slide 2 ===
+1. 她們明天要去哪裡？
+2. 誰在那裡等她們？
+3. 那個地方遠嗎？元真覺得可以怎麼去？
+4. 她們現在要做什麼？
+Tāmen míngtiān yào qù nǎlǐ?
+Shéi zài nàlǐ děng tāmen?
+Nà ge dìfāng yuǎn ma? Yuánzhēn juéde kěyǐ zěnme qù?
+Tāmen xiànzài yào zuò shénme?
+對話一
+=== slide 3 ===
+怎麼
+zěnme
+這首歌怎麼唱？
+Zhè shǒu gē zěnme chàng?
+Adv
+how
+=== slide 4 ===
+到
+dào
+我要到他家去。
+Wǒ yào dào tā jiā qù.
+Prep
+to
+他家
+=== slide 5 ===
+飯店
+fàndiàn
+我後天要到這家飯店去看朋友。
+Wǒ hòutiān yào dào zhè jiā fàndiàn
+N
+hotel (M:家)
+qù kàn péngyǒu.
+=== slide 6 ===
+旅館
+lǚguǎn
+N
+inn; hotel (M:家)
+=== slide 7 ===
+找
+zhǎo
+我今天想找朋友去吃飯。
+Wǒ jīntiān xiǎng zhǎo péngyǒu qù chīfàn.
+V
+to visit; to see (a person)
+=== slide 8 ===
+韓國
+Hánguó
+N
+Korea
+by Freepik
+from Flaticon
+=== slide 9 ===
+到
+dào
+我每天早上八點半到學校。
+Wǒ měi tiān zǎoshàng bā diǎn bàn dào xuéxiào.
+V
+to arrive (a place)
+12
+6
+3
+9
+1
+2
+4
+5
+7
+8
+10
+11
+=== slide 10 ===
+等
+děng
+我的朋友在那家旅館前面等我。
+Wǒ de péngyǒu zài nà jiā lǚguǎn
+V
+to wait for
+qiánmiàn děng wǒ.
+旅館
+=== slide 11 ===
+坐
+zuò
+V
+to take (transportations)
+=== slide 12 ===
+捷運/地鐵
+jiéyùn /
+dìtiě
+N
+MRT; metro; subway
+=== slide 13 ===
+公共汽車/公車
+gōnggòngqìchē/gōngchē
+你想坐捷運去，
+還是坐公車去？
+Nǐ xiǎng zuò jiéyùn qù,
+N
+bus (M:部/輛)
+háishì zuò gōngchē qù?
+=== slide 14 ===
+車(子)
+/汽車
+chē(zi)/qìchē
+N
+automobile; car (M:輛)
+=== slide 15 ===
+計程車
+jìchéngchē
+N
+taxi (M:輛)
+=== slide 16 ===
+火車
+huǒchē
+N
+train
+=== slide 17 ===
+上車
+shàngchē
+V-sep
+to get on a bus; to get in a car
+=== slide 18 ===
+下車
+xiàchē
+你要在這裡下車嗎？
+Nǐ yào zài zhèlǐ xiàchē ma?
+V-sep
+to get off a bus; to get out of a car
+=== slide 19 ===
+遠
+yuǎn
+他家有點遠，
+我們可以坐捷運去嗎？
+Tā jiā yǒudiǎn yuǎn,
+Vs
+far
+wǒmen kěyǐ zuò jiéyùn qù ma?
+他家
+=== slide 20 ===
+近
+jìn
+Vs
+near
+他家
+=== slide 21 ===
+想
+xiǎng
+他很喜歡喝茶，我想你可以送他一些台灣茶。
+Tā hěn xǐhuān hē chá, wǒ xiǎng nǐ kěyǐ sòng tā yìxiē Táiwān chá .
+Vst
+to think
+=== slide 22 ===
+從
+cóng
+他要從他家走路去學校。
+Tā yào cóng tā jiā zǒulù qù xuéxiào.
+Prep
+from
+=== slide 23 ===
+走路
+zǒulù
+V-sep
+to walk (on foot)
+=== slide 24 ===
+走
+zǒu
+那家餐廳很近，
+我們走路去吧！
+Nà jiā cāntīng hěn jìn,
+Vi
+to walk (on foot)
+wǒmen zǒulù qù ba!
+=== slide 25 ===
+先
+xiān
+我很餓，
+我們可以先吃飯嗎？
+Wǒ hěn è,
+Adv
+first; in advance
+wǒmen kěyǐ xiān chīfàn ma?
+=== slide 26 ===
+地圖
+dìtú
+這張地圖上有十多家餐廳，我們要去哪一家？
+Zhè zhāng dìtú shàng yǒu shí duō jiā cāntīng,
+N
+map (M:張)
+wǒmen yào qù nǎ yì jiā?
+=== slide 27 ===
+錶/
+手錶
+biǎo/
+shǒubiǎo
+明天是爸爸的生日，我要送他一個錶。
+Míngtiān shì bàba de shēngrì,
+N
+watch (M:個)
+wǒ yào sòng tā yí ge biǎo.
+=== slide 28 ===
+了
+le
+我累了，不想走了。
+Wǒ lèi le, bù xiǎng zǒu le.
+Ptc
+indicating changed situations
+=== slide 29 ===
+1.A:你從哪裡來？
+B:我從飯店來。
+Nǐ cóng nǎlǐ lái?
+I. Sentences with 從 or/and 到
+S
+從/到
+PW
+來/去
+他
+從
+學校
+來。
+我
+到
+他家
+去。
+(1)
+This sentence pattern is used to convey someone departing from somewhere or going to somewhere.
+Wǒ cóng fàndiàn lái.
+=== slide 30 ===
+2.A:你到哪裡去？
+B:我到咖啡廳去。
+Nǐ dào nǎlǐ qù?
+3.A:他到圖書館去嗎？
+B:他不到圖書館去，他到朋友家去。
+Tā dào túshūguǎn qù ma?
+I. Sentences with 從 or/and 到
+Wǒ dào kāfēitīng qù.
+Tā bú dào túshūguǎn qù, tā dào péngyǒu jiā qù.
+=== slide 31 ===
+(2)
+1. 他從旅館到我家來吃飯。
+2. 他從學校到飲料店去買珍珠奶茶。
+3. 他今天從韓國到台灣來看朋友。
+Tā cóng lǚguǎn dào wǒ jiā lái chīfàn.
+S
+從
+PW1
+到
+PW2
+來/去
+purpose
+我
+從
+我家
+到
+學校
+去
+上課。
+I. Sentences with 從 or/and 到
+Tā cóng xuéxiào dào yǐnliào diàn qù mǎi zhēnzhū nǎichá.
+Tā jīntiān cóng Hánguó dào Táiwān lái kàn péngyǒu.
+=== slide 32 ===
+p.163
+Describe the pictures with ‘‘S + 從……到……來/去……’’.
+_____________________________________
+=== slide 33 ===
+p.163
+Describe the pictures with ‘‘S + 從……到……來/去……’’.
+_____________________________________
+_____________________________________
+=== slide 34 ===
+1.A:你們怎麼來？
+B:我們騎腳踏車來。
+Nǐmen zěnme lái?
+II. How to Get Around with Transportation
+S
+how
+來/去
+A:    你
+怎麼
+去？
+B:    我
+坐公車
+去。
+This pattern expresses how to get around with transportation or on foot.
+Wǒmen qí jiǎotàchē lái.
+=== slide 35 ===
+2.A:你要走路去嗎？
+B:我不要走路去，我要坐捷運去。
+Nǐ yào zǒulù qù ma?
+II. How to Get Around with Transportation
+3.A:他坐公車到學校去嗎？
+B:不，他坐計程車到學校去。
+Tā zuò gōngchē dào xuéxiào qù ma?
+Wǒ bú yào zǒulù qù, wǒ yào zuò jiéyùn qù.
+Bù, tā zuò jìchéngchē dào xuéxiào qù.
+=== slide 36 ===
+zěnme / dào / nǐ / tā jiā / qù / ?
+1.怎麼/到/你/他家/去/？
+dào / zuò gōngchē / měitiān / lái / xuéxiào / tā / .
+2.到/坐公車/每天/來/學校/他/。
+bú yào / nà jiā / zǒulù / qù / dào / fàndiàn / wǒ / .
+3.不要/那家/走路/去/到/飯店/我/。
+Rearrange the following sentences.
+=== slide 37 ===
+1.我餓了，想吃一點東西。
+2.孩子都累了，我們一起休息吧！
+3.啊！現在十點了！我的錶慢了。
+Wǒ è le, xiǎng chī yìdiǎn dōngxi.
+(1)
+S
+Vs
+了
+我
+餓
+了。
+III.了Indicating Changed Situations
+When there is a new situation, 了 can be placed at the end of the sentence to express the change.
+Ā! Xiànzài shí diǎn le! wǒ de biǎo màn le.
+Háizi dōu lèi le, wǒmen yìqǐ xiūxí ba!
+=== slide 38 ===
+1.你十五歲了，應該學做飯了。
+2.上課了，老師來了，我們不可以玩手機了。
+Nǐ shíwǔ suì le, yīnggāi xué zuòfàn le.
+(2)
+S
+(Vaux) V
+了
+公車
+來
+了。
+我們
+可以上車
+了。
+III. 了 Indicating Changed Situations
+Shàngkè le, lǎoshī lái le, wǒmen bù kěyǐ wán shǒujī le.
+=== slide 39 ===
+3.A:請你明天早上九點來。
+B:好，我知道了，謝謝。
+Qǐng nǐ míngtiān zǎoshàng jiǔ diǎn lái.
+III.了Indicating Changed Situations
+Hǎo,  wǒ zhīdào le, xièxie.
+=== slide 40 ===
+2.現在東西都___________________。
+Jīntiān tiānqì
+1.今天天氣___________________。
+Xiànzài dōngxi dōu
+Complete the following sentences.
+=== slide 41 ===
+學生: _________！謝謝老師。
+Lǎoshī : bù kěyǐ shuō 「chīfàn de hěn kuài」,  yīnggāi shuō
+3.老師:不可以說「吃飯得很快」，應該說
+「吃飯吃得很快」，你們_________了嗎？
+(懂 dŏng, to understand)
+p.152
+Xuéshēng:
+「chīfàn chī de hěnkuài」,  nǐmen                       le ma?
+Xièxie lǎoshī.
+=== slide 42 ===
+1. 天美飯店在什麼路？
+2. 那裡附近有什麼？
+3. 友美想怎麼去？
+4. 友美覺得坐捷運怎麼樣？
+Tiānměi fàndiàn zài shénme lù?
+Nàlǐ fùjìn yǒu shénme?
+Yǒuměi xiǎng zěnme qù?
+Yǒuměi juéde zuò jiéyùn zěnmeyàng?
+對話二
+=== slide 43 ===
+路/
+馬路
+lù/
+mǎlù
+路上有很多車。
+Lù shàng yǒu hěn duō chē.
+N
+road (M:條tiáo)
+=== slide 44 ===
+條
+tiáo
+M
+measure word for roads, fish, river, etc.
+=== slide 45 ===
+街
+jiē
+現在這條街上沒有車。
+Xiànzài zhè tiáo jiē shàng méi yǒu chē.
+N
+street (M:條tiáo)
+=== slide 46 ===
+地方
+dìfāng
+這個地方好漂亮，
+我好喜歡。
+Zhè ge dìfāng hǎo piàoliàng,
+N
+place
+wǒ hǎo xǐhuān.
+=== slide 47 ===
+附近
+fùjìn
+學校附近有很多飲料店。
+Xuéxiào fùjìn yǒu hěn duō yǐnliào diàn.
+N
+vicinity
+=== slide 48 ===
+郵局
+yóujú
+N
+post office (M:家/間)
+郵局
+=== slide 49 ===
+寄
+jì
+V
+to mail
+郵局
+=== slide 50 ===
+信
+xìn
+N
+letter (M:封fēng)
+郵局
+=== slide 51 ===
+封
+fēng
+M
+measure word for letters
+=== slide 52 ===
+信封
+xìnfēng
+我要到郵局去寄信，也要買一些信封。
+Wǒ yào dào yóujú qù jì xìn,
+N
+envelope
+yě yào mǎi yìxiē xìnfēng.
+=== slide 53 ===
+超級市場
+/超市
+chāojíshìchǎng
+/chāoshì
+N
+supermarket (M:家)
+=== slide 54 ===
+市場
+shìchǎng
+N
+market
+Wǒ yào dào chāojíshìchǎng qù mǎi dàn.
+我要到超級市場去買蛋。
+=== slide 55 ===
+一定
+yídìng
+我明天有空，一定可以去。
+Wǒ míngtiān yǒukòng, yídìng kěyǐ qù.
+Adv
+surely; certainly; definitely
+=== slide 56 ===
+又
+yòu
+這種巧克力冰淇淋
+又便宜又好吃。
+Zhè zhǒng qiǎokèlì bīngqílín
+Adv
+both…and…
+yòu piányí yòu hǎochī.
+10元
+=== slide 57 ===
+方便
+fāngbiàn
+我每天坐捷運去上課，我覺得很方便。
+Wǒ měi tiān zuò jiéyùn qù shàngkè,
+Vs
+convenient
+wǒ juéde hěn fāngbiàn.
+=== slide 58 ===
+舒服
+shūfu
+今天天氣不冷也不熱，很舒服。
+Jīntiān tiānqì bù lěng yě bú rè,
+Vs
+comfortable
+hěn shūfu.
+=== slide 59 ===
+1.走路去太慢了!
+2.唱歌、跳舞都很有趣。
+3. 跑步、游泳、打網球，我都喜歡。
+Zǒulù qù tài màn le!
+I. Verb-Objects Serving as Topics
+V (O)
+Comment
+坐捷運
+很方便。
+踢足球，
+我們都很喜歡。
+Pǎobù, yóuyǒng, dǎ wǎngqiú, wǒ dōu xǐhuān.
+Chànggē, tiàowǔ dōu hěn yǒuqù.
+=== slide 60 ===
+__________很快，也很舒服，我不想走路去。
+我家附近有一家超級市場， __________很方便。
+__________我會， __________我不會。
+p.171
+hěn kuài, yě hěn shūfu, wǒ bù xiǎng zǒulù qù.
+Complete the following sentences.
+Wǒ jiā fùjìn yǒu yì jiā chāojíshìchǎng,
+hěn fāngbiàn.
+wǒ huì,
+wǒ bú huì.
+=== slide 61 ===
+II. Sentences with Adverb 又……又……
+This double 又 structure is like “both… and...”. It is used to describe two qualities to the subject. However, 又 can not be followed by nouns.
+S
+又
+Vs / (Vaux) V
+又
+Vs / (Vaux) V
+台北的捷運
+又
+快
+又
+方便。
+他
+又
+會唱歌
+又
+會畫畫。
+1. 我同學的妹妹又可愛又漂亮。
+2. 我現在又餓又渴，想喝一點兒茶、吃一點兒飯。
+Wǒ tóngxué de mèimei yòu kěài yòu piàoliang.
+Wǒ xiànzài yòu è yòu kě, xiǎng hē yìdiǎnr chá, chī yìdiǎnr fàn.
+=== slide 62 ===
+S
+又
+Vs / (Vaux) V
+又
+Vs / (Vaux) V
+台北的捷運
+又
+快
+又
+方便。
+他
+又
+會唱歌
+又
+會畫畫。
+3. 他又想去日本，又想去韓國，不知道應該先去哪國。
+Tā yòu xiǎng qù Rìběn, yòu xiǎng qù Hánguó, bù zhīdào yīnggāi xiān qù nǎ guó.
+II. Sentences with Adverb 又……又……
+This double 又 structure is like “both… and...”. It is used to describe two qualities to the subject. However, 又 can not be followed by nouns.
+=== slide 63 ===
+Nǐ xǐhuān xiàtiān ma?
+1. A:你喜歡夏天嗎？
+Zhělǐ de
+B:這裡的____________，我不喜歡。
+(熱/不舒服)
+rè    bù shūfu
+Complete the following sentences with 又……又…….
+wǒ bù xǐhuān.
+=== slide 64 ===
+Nǐ juéde zhè jiā cāntīng de niúròu miàn zěnmeyàng?
+2. A:你覺得這家餐廳的牛肉麵怎麼樣？
+B:____________________。
+(好吃/便宜)
+hǎochī  piányí
+Tā chángcháng qù hǎibiān ma?
+3. A:他常常去海邊嗎？
+B:他____________，每個週末都去海邊。
+měi gè zhōumò dōu qù hǎibiān.
+Tā
+(游泳/曬太陽)
+yóuyǒng shài tàiyáng
+=== slide 65 ===
+1. 他平常坐哪一條捷運線去上課？
+2. 他也坐捷運去哪裡？
+3. 朋友去他家方便嗎？
+4. 他家附近有機場嗎？他可以怎麼去機場？
+Tā píngcháng zuò nǎ yì tiáo jiéyùn xiàn qù shàngkè?
+Tā  kěyǐ zěnme qù jīchǎng?
+Tā jiā fùjìn yǒu jīchǎng ma?
+Péngyǒu qù tā jiā fāngbiàn ma?
+Tā yě zuò jiéyùn qù nǎlǐ?
+短文
+=== slide 66 ===
+線
+xiàn
+我家附近有兩條捷運線。
+Wǒ jiā fùjìn yǒu liǎng tiáo jiéyùn xiàn.
+N
+line (M:條)
+象山
+R02
+淡水
+R28
+南港展覽館
+BL23
+頂埔
+BL01
+台北BL12
+車站
+R10
+=== slide 67 ===
+藍
+lán
+Vs
+blue
+象山
+R02
+淡水
+R28
+南港展覽館
+BL23
+頂埔
+BL01
+台北BL12
+車站
+R10
+=== slide 68 ===
+藍色
+lánsè
+N
+blue color
+象山
+R02
+淡水
+R28
+南港展覽館
+BL23
+頂埔
+BL01
+台北BL12
+車站
+R10
+=== slide 69 ===
+機場/
+飛機場
+jīchǎng/
+fēijīchǎng
+我明天早上九點要到機場。
+Wǒ míngtiān zǎoshàng jiǔ diǎn yào dào jīchǎng.
+N
+airport
+12
+6
+3
+9
+1
+2
+4
+5
+7
+8
+10
+11
+=== slide 70 ===
+開車
+kāichē
+V-sep
+to drive a car
+=== slide 71 ===
+司機
+sījī
+那位司機開車開得很好。
+Nà wèi sījī kāichē kāi de hěn hǎo.
+N
+driver
+=== slide 72 ===
+車站
+chēzhàn
+N
+bus (or rail) station
+在這個大車站，坐公車、捷運、火車都很方便。
+Zài zhè ge dà chēzhàn, zuò gōngchē,
+jiéyùn, huǒchē dōu hěn fāngbiàn.
+=== slide 73 ===
+站
+zhàn
+N
+station
+你家附近有捷運站嗎？
+Nǐ jiā fùjìn yǒu jiéyùn zhàn ma?
+=== slide 74 ===
+飛機
+fēijī
+N
+airplane; aircraft (M: 架jià)
+我要坐飛機到英國去。
+Wǒ yào zuò fēijī dào Yīngguó qù.
+=== slide 75 ===
+架
+jià
+M
+measure word for airplanes
+=== slide 76 ===
+飛
+fēi
+Zhè zhī xiǎoniǎo huì fēi ma?
+Vi
+to fly
+這隻小鳥會飛嗎？
+=== slide 77 ===
+起飛
+qǐfēi
+你看，飛機起飛了！
+Nǐ kàn, fēijī qǐfēi le!
+Vp
+to take off  (an airplane)

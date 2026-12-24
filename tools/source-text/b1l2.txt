@@ -1,0 +1,1078 @@
+=== slide 1 ===
+第二課 你幾點去學校？
+Dì èr kè     Nǐ jǐ diǎn qù xuéxiào?
+=== slide 2 ===
+1.中明星期一去學校嗎？
+2.中明幾點去圖書館？
+3.中明中午回家嗎？
+Zhōngmíng xīngqí yī qù xuéxiào ma?
+Zhōngmíng jǐ diǎn qù túshūguǎn?
+Zhōngmíng zhōngwǔ huíjiā ma?
+=== slide 3 ===
+4.中明星期一下午有課嗎？
+5.中明幾點下課？
+Zhōngmíng xīngqí yī xiàwǔ yǒu kè ma?
+Zhōngmíng jǐ diǎn xiàkè?
+=== slide 4 ===
+幾
+jǐ
+現在幾點?
+Xiànzài jǐ diǎn?
+N
+How many?
+12
+6
+3
+9
+1
+2
+4
+5
+7
+8
+10
+11
+=== slide 5 ===
+點
+diǎn
+M
+o’clock
+12
+6
+3
+9
+1
+2
+4
+5
+7
+8
+10
+11
+三點
+=== slide 6 ===
+點鐘
+diǎnzhōng
+M
+o’clock
+12
+6
+3
+9
+1
+2
+4
+5
+7
+8
+10
+11
+三點鐘
+=== slide 7 ===
+現在
+xiànzài
+現在幾點鐘？
+Xiànzài jǐ diǎnzhōng?
+N
+now
+12
+6
+3
+9
+1
+2
+4
+5
+7
+8
+10
+11
+=== slide 8 ===
+去
+qù
+V
+to go
+=== slide 9 ===
+學校
+xuéxiào
+你幾點去學校？
+Nǐ jǐ diǎn qù xuéxiào?
+N
+school
+=== slide 10 ===
+媽媽
+māma
+N
+mom
+by Iconpro86
+from Flaticon
+=== slide 11 ===
+爸爸
+bàba
+N
+dad
+by Iconpro86
+from Flaticon
+=== slide 12 ===
+孩子
+háizi
+N
+child; children
+by Iconpro86
+from Flaticon
+=== slide 13 ===
+今天
+jīntiān
+N
+today
+星期一
+星期二
+星期三
+星期四
+星期五
+星期六
+星期日
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+=== slide 14 ===
+星期
+xīngqí
+N
+week; day of week
+星期一
+星期二
+星期三
+星期四
+星期五
+星期六
+星期日
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+=== slide 15 ===
+月
+yuè
+N
+month
+五月
+星期一
+星期二
+星期三
+星期四
+星期五
+星期六
+星期日
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+=== slide 16 ===
+號
+hào
+M
+measure word for dates (verbal usage) and numbers
+五月
+星期一
+星期二
+星期三
+星期四
+星期五
+星期六
+星期日
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+=== slide 17 ===
+日
+rì
+今天是五月十七日。
+Jīntiān shì wǔ yuè shíqī rì.
+N
+day
+五月
+星期一
+星期二
+星期三
+星期四
+星期五
+星期六
+星期日
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+=== slide 18 ===
+星期天
+xīngqí tiān
+N
+Sunday
+五月
+星期一
+星期二
+星期三
+星期四
+星期五
+星期六
+星期日
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+by Iconpro86
+from Flaticon
+=== slide 19 ===
+早上
+zǎoshàng
+N
+morning
+12
+6
+3
+9
+1
+2
+4
+5
+7
+8
+10
+11
+七點半
+=== slide 20 ===
+有
+yǒu
+Vst
+to have
+學校有學生
+學校沒學生
+=== slide 21 ===
+沒
+méi
+Adv
+not
+學校有學生
+學校沒學生
+=== slide 22 ===
+課
+kè
+B：我今天早上沒有課。
+B : Wǒ jīntiān zǎoshàng méi yǒu kè.
+N
+class
+A : Nǐ jīntiān zǎoshàng yǒu kè ma?
+A：你今天早上有課嗎？
+=== slide 23 ===
+圖書館
+túshūguǎn
+你幾點去圖書館？
+Nǐ jǐdiǎn qù túshūguǎn?
+N
+library
+=== slide 24 ===
+中午
+zhōngwǔ
+N
+noon
+12
+6
+3
+9
+1
+2
+4
+5
+7
+8
+10
+11
+十二點
+=== slide 25 ===
+回
+huí
+你中午回家嗎？
+Nǐ zhōngwǔ huí jiā ma?
+V
+to return
+=== slide 26 ===
+家
+jiā
+N
+home; house
+by Iconpro86
+from Flaticon
+=== slide 27 ===
+家人
+jiārén
+N
+family members
+=== slide 28 ===
+下午
+xiàwǔ
+N
+afternoon
+12
+6
+3
+9
+1
+2
+4
+5
+7
+8
+10
+11
+四點
+=== slide 29 ===
+上午
+shàngwǔ
+N
+morning
+=== slide 30 ===
+下課
+xiàkè
+V-sep
+class dismissed
+=== slide 31 ===
+上課
+shàngkè
+V-sep
+to go to class; to attend class
+=== slide 32 ===
+分
+fēn
+我八點十分去學校。
+Wǒ bā diǎn shí fēn qù xuéxiào.
+M
+minute
+12
+6
+3
+9
+1
+2
+4
+5
+7
+8
+10
+11
+=== slide 33 ===
+A:現在幾點？
+B:現在十點二十五分。
+幾點
+jǐdiǎn
+Phrase
+what time?
+Xiànzài jǐ diǎn?
+Xiànzài shí diǎn èrshíwǔ fēn.
+12
+6
+3
+9
+1
+2
+4
+5
+7
+8
+10
+11
+=== slide 34 ===
+幾點鐘
+jǐ diǎnzhōng
+Phrase
+what time?
+12
+6
+3
+9
+1
+2
+4
+5
+7
+8
+10
+11
+=== slide 35 ===
+Nu
+點diǎn
+Nu
+分fēn
+九
+點
+二十
+分
+1. A：現在(是)幾點(幾分)？
+B：現在(是)十點十五分。
+Xiànzài (shì) jǐ diǎn (jǐ fēn)?
+I. Indicating time
+When expressing a date in Chinese, the month comes before the date. The numbers from 1 to 6 follow 星期 are used to express Monday to Saturday respectively. 幾 is used to ask dates, months and time.
+Xiànzài (shì) shí diǎn shíwǔ fēn.
+=== slide 36 ===
+星期xīngqí
+Nu
+星期
+四
+2. A：今天(是)星期幾？
+B： 今天(是)星期一。
+Jīntiān (shì) xīngqí jǐ?
+Jīntiān (shì) xīngqí yī.
+I. Indicating time
+When expressing a date in Chinese, the month comes before the date. The numbers from 1 to 6 follow 星期 are used to express Monday to Saturday respectively. 幾 is used to ask dates, months and time.
+=== slide 37 ===
+Nu
+月
+Nu
+號/日
+五
+月
+十六
+號/日
+3. A：今天(是)幾月幾號？
+B：今天(是)十二月七號。
+Jīntiān (shì) jǐ yuè jǐ hào?
+Jīntiān (shì) shíèr yuè qī hào.
+I. Indicating time
+When expressing a date in Chinese, the month comes before the date. The numbers from 1 to 6 follow 星期 are used to express Monday to Saturday respectively. 幾 is used to ask dates, months and time.
+=== slide 38 ===
+1. A：現在（是）幾點 (幾分)？
+B： __________________。
+2. A：今天（是）星期幾？
+B： __________________。
+3. A：今天（是）幾月幾號？
+B：＿＿＿＿＿＿＿＿＿。
+Xiànzài (shì) jǐ diǎn (jǐ fēn)?
+Jīntiān (shì) xīngqí jǐ?
+Jīntiān (shì) jǐ yuè jǐ hào?
+=== slide 39 ===
+S
+Time Word
+V (O)
+他
+八點
+回家。
+1. 我九點三十分上課。
+2. 他今天沒有課。
+3. 你幾點去圖書館？
+Wǒ jiǔ diǎn sānshí fēn shàngkè.
+Tā jīntiān méi yǒu kè.
+Nǐ jǐdiǎn qù túshūguǎn?
+II. Placement of Time Words
+In this pattern, time of event is always precedes the verb.
+=== slide 40 ===
+1. A：你今天幾點下課？
+B： ＿＿＿＿＿＿＿＿。
+2. A：你星期幾不去學校？
+B：＿＿＿＿＿＿＿＿。
+3. A：你幾月幾號去日本？
+B：＿＿＿＿＿＿＿＿。
+Nǐ jīntiān jǐ diǎn xiàkè?
+Nǐ xīngqí jǐ bú qù xuéxiào?
+Nǐ jǐ yuè jǐ hào qù Rìběn?
+=== slide 41 ===
+S
+有/沒有
+O
+她
+有
+台灣朋友。
+1. 我們有新同學。
+2. A：王先生有孩子嗎？
+B：王先生沒有孩子。
+Wǒmen yǒu xīn tóngxué.
+III. Expressing Possession with 有/沒有
+In this pattern, 有refers to possession or ownership and is always negatd with 沒.
+A：Wáng xiānshēng yǒu háizi ma?
+B：Wáng xiānshēng méi yǒu háizi.
+=== slide 42 ===
+S
+有/沒有
+O
+她
+有
+台灣朋友。
+3. A：你今天有課嗎？
+B：我今天下午有課。
+Nǐ jīntiān yǒu kè ma?
+Wǒ jīntiān xiàwǔ yǒu kè.
+III. Expressing Possession with 有/沒有
+In this pattern, 有refers to possession or ownership and is always negatd with 沒.
+=== slide 43 ===
+1. A：你有美國朋友嗎？
+2. A：你有手機嗎？
+3. A：誰有水？
+Nǐ yǒu Měiguó péngyǒu ma?
+Nǐ yǒu shǒujī ma?
+Shéi yǒu shuǐ?
+B： ________________。
+B： ________________。
+B： ________________。
+=== slide 44 ===
+1.中明、友美今天去宜文家嗎？
+2.宜文的生日是幾月幾號星期幾？
+3.友美明天幾點去宜文家？
+Zhōngmíng, Yǒuměi jīntiān qù Yíwén jiā ma?
+Yíwén de shēngrì shì jǐ yuè jǐ hào xīngqí jǐ?
+Yǒuměi míngtiān jǐ diǎn qù Yíwén jiā?
+=== slide 45 ===
+明天
+míngtiān
+N
+tomorrow
+星期一
+星期二
+星期三
+星期四
+星期五
+星期六
+星期日
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+by Iconpro86
+from Flaticon
+今天
+=== slide 46 ===
+昨天
+zuótiān
+你昨天幾點回家？
+Nǐ zuótiān jǐ diǎn huí jiā?
+N
+yesterday
+星期一
+星期二
+星期三
+星期四
+星期五
+星期六
+星期日
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+今天
+by Iconpro86
+from Flaticon
+=== slide 47 ===
+週末
+zhōumò
+N
+weekend
+星期一
+星期二
+星期三
+星期四
+星期五
+星期六
+星期日
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+=== slide 48 ===
+要
+yào
+你要水嗎？我要喝珍珠奶茶。
+Nǐ yào shuǐ ma?Wǒ yào hē zhēnzhū nǎichá.
+V/Vaux
+to want (to do something)
+=== slide 49 ===
+來
+lái
+他今天不來學校嗎？
+Tā jīntiān bù lái xuéxiào ma?
+V
+to come
+=== slide 50 ===
+啊
+ā
+Ptc
+Ah, an interjection, indicating surprise
+=== slide 51 ===
+的
+de
+Ptc
+possessive particle
+=== slide 52 ===
+生日
+shēngrì
+N
+birthday
+=== slide 53 ===
+快樂
+kuàilè
+啊！今天是你的生日。
+生日快樂！
+Ā! Jīntiān shì nǐ de shēngrì.
+Vs
+happy
+Shēngrì kuàilè!
+=== slide 54 ===
+晚上
+wǎnshàng
+N
+evening; night
+=== slide 55 ===
+問題
+wèntí
+老師：你們有問題嗎？
+學生：沒有。謝謝老師。
+Lǎoshī：Nǐmen yǒu wèntí ma?
+N
+question; problem
+Xuéshēng：Méi yǒu. Xièxie lǎoshī.
+=== slide 56 ===
+沒問題
+Méi wèntí.
+Phrase
+No problem.
+=== slide 57 ===
+明天見
+Míngtiān jiàn.
+Phrase
+See you tomorrow.
+=== slide 58 ===
+再見
+Zàijiàn.
+Phrase
+Good-bye.
+=== slide 59 ===
+N
+的
+N
+我
+的
+孩子
+宜文
+的
+生日
+台灣
+的
+學校
+1. 你的手機很新。
+2. 他的孩子很可愛嗎？
+3. 我的英國朋友不喜歡喝奶茶。
+Nǐ de shǒujī hěn xīn.
+I. 的 as a Possessive Particle
+Tā de háizi hěn kěài ma?
+Wǒ de Yīngguó péngyǒu bù xǐhuān hē nǎichá.
+=== slide 60 ===
+1. 媽媽＿＿生日是二月二十四號。
+2.你喜歡台灣＿＿水果嗎？
+3.＿＿的＿＿＿明天去美國。
+Māma             shēngrì shì èr yuè èrshísì hào.
+Nǐ xǐhuān Táiwān         shuǐguǒ ma?
+de                    míngtiān qù Měiguó.
+=== slide 61 ===
+1. 媽媽喜歡喝奶茶。
+2. 你要去老師家嗎？
+3. 我愛吃水果，不愛喝珍珠奶茶。
+Māma xǐhuān hē nǎichá.
+Nǐ yào qù lǎoshī jiā ma?
+Wǒ ài chī shuǐguǒ, bú ài hē zhēnzhū nǎichá。
+II. Placement of a Vaux
+Auxiliary verbs (Vaux) always precedes verbs when used in Chinese sentences.
+S
+Vaux
+V (O)
+我
+要
+喝茶。
+=== slide 62 ===
+1. A：你要吃水果嗎？
+B：＿＿＿＿＿＿＿＿
+2. A： 你喜歡來學校嗎？
+B：＿＿＿＿＿＿＿＿
+3. A： 你愛喝什麼？
+B：＿＿＿＿＿＿＿＿
+Nǐ yào chī shuǐguǒ ma?
+Nǐ xǐhuān lái xuéxiào ma?
+Nǐ ài hē shénme?
+=== slide 63 ===
+1. 老師忙不忙？
+2. 他有沒有台灣朋友？
+3. 你喜(歡)不喜歡喝茶？
+Ｓ
+Vs/V/Vaux
+不
+Vs/V/Vaux
+你
+忙
+不
+忙？
+你
+吃
+不
+吃？
+他
+要
+不
+要去？
+Lǎoshī máng bù máng?
+III. Questions with Positive-Negative Form
+A question can be formed by “positive -negative” ways .  It is close to yes /no question in English ,but嗎  is never used in this pattern.
+Tā yǒu méi yǒu Táiwān péngyǒu?
+Nǐ xǐ(huān) bù xǐhuān hē chá?
+=== slide 64 ===
+1. A：台灣＿＿＿＿＿＿＿＿？
+B：台灣很熱。
+2. A： 你＿＿＿＿＿吃水果？
+B： 我很喜歡吃。
+3. A： 你＿＿＿＿＿＿＿？
+B： 我不要去他家。
+Táiwān
+Táiwān hěn rè.
+Nǐ                       chī shuǐguǒ?
+Wǒ hěn xǐhuān chī.
+Nǐ
+Wǒ búyào qù tā jiā
+=== slide 65 ===
+1. 友美幾歲？
+2. 友美幾點上課？幾點下課？
+3. 友美下午一點做什麼？
+4. 友美幾點睡覺？
+Yǒuměi jǐ suì?
+Yǒuměi jǐ diǎn shàngkè? Jǐ diǎn xiàkè?
+Yǒuměi xiàwǔ yì diǎn zuò shénme?
+Yǒuměi jǐ diǎn shuìjiào?
+=== slide 66 ===
+做
+zuò
+你今天要做什麼？
+Nǐ jīntiān yào zuò shénme?
+V
+to make; to do
+=== slide 67 ===
+歲
+suì
+我爸爸五十歲，我媽媽四十八歲。
+Wǒ bàba wǔshí suì, wǒ māma sìshíbā suì.
+M
+measure word for age
+50歲
+48歲
+=== slide 68 ===
+起床
+qǐchuáng
+我今天七點起床。
+Wǒ jīntiān qī diǎn qǐchuáng.
+Vp
+to get up
+=== slide 69 ===
+午飯
+wǔfàn
+N
+lunch
+12
+6
+3
+9
+1
+2
+4
+5
+7
+8
+10
+11
+=== slide 70 ===
+早飯
+zǎofàn
+N
+breakfast
+=== slide 71 ===
+晚飯
+wǎnfàn
+N
+dinner
+12
+6
+3
+9
+1
+2
+4
+5
+7
+8
+10
+11
+=== slide 72 ===
+飯
+fàn
+N
+cooked rice; meal
+Photo by Mgg Vitchakorn on Unsplash
+=== slide 73 ===
+做飯
+zuòfàn
+V-sep
+to cook
+我很喜歡做飯。
+Wǒ hěn xǐhuān zuòfàn.
+=== slide 74 ===
+睡覺
+shuìjiào
+宜文昨天幾點睡覺？
+V-sep
+to sleep; to go to bed
+Yíwén zuótiān jǐ diǎn shuìjiào?
+=== slide 75 ===
+忙
+máng
+媽媽忙不忙？
+Vs
+busy
+Māma máng bù máng?
+=== slide 76 ===
+累
+lèi
+中明今天很累。
+Zhōngmíng jīntiān hěn lèi.
+Vs
+tired

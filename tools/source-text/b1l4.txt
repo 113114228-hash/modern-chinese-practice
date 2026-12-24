@@ -1,0 +1,836 @@
+=== slide 1 ===
+第四課 你要咖啡還是茶？
+Dì   sì   kè        Nǐ    yào    kāfēi    háishì    chá?
+=== slide 2 ===
+中明說天氣很熱，他們要去做什麼？
+中明喜歡喝咖啡還是喝茶？
+為什麼(why)友美要去那家餐廳？
+那家餐廳賣飲料嗎？
+天氣熱，你喜歡做什麼？
+Zhōngmíng shuō tiānqì hěn rè, tāmen yào qù zuò shénme?
+Zhōngmíng xǐhuān hē kāfēi háishì hē chá?
+Wèishénme Yǒuměi yào qù nà jiā cāntīng?
+Nà jiā cāntīng mài yǐnliào ma?
+Tānqì rè, nǐ xǐhuān zuò shénme?
+=== slide 3 ===
+咖啡
+kāfēi
+N
+coffee
+=== slide 4 ===
+還是
+háishì
+你要喝什麼？
+咖啡還是茶？
+Nǐ yào hē shénme?
+Conj
+or (for question)
+Kāfēi háishì chá?
+=== slide 5 ===
+天氣
+tiānqì
+N
+weather
+=== slide 6 ===
+好
+hǎo
+Adv
+very
+=== slide 7 ===
+熱
+rè
+今天天氣好熱。
+Jīntiān tiānqì hǎo rè.
+Vs
+hot
+by Freepik
+from Flaticon
+=== slide 8 ===
+冷
+lěng
+Vs
+cold
+by Freepik
+from Flaticon
+=== slide 9 ===
+飲料
+yǐnliào
+N
+beverage
+=== slide 10 ===
+也
+yě
+我很忙，也很累。
+Wǒ hěn máng, yě hěn lèi.
+Adv
+also; too; as well
+=== slide 11 ===
+餓
+è
+Vs
+hungry
+=== slide 12 ===
+渴
+kě
+現在我不渴，我很餓。
+Xiànzài wǒ bù kě, wǒ hěn è.
+Vs
+thirsty
+=== slide 13 ===
+(一)點
+(兒)
+(yì)diǎn(r)
+我想喝一點兒飲料。
+Wǒ xiǎng hē yìdiǎnr yǐnliào.
+Det
+a little; a bit
+=== slide 14 ===
+餐廳/飯館
+cāntīng/
+fànguǎn
+N
+restaurant (M:家)
+=== slide 15 ===
+家
+jiā
+你想去哪家餐廳？
+Nǐ xiǎng qù nǎ jiā cāntīng?
+M
+measure word for restaurants
+=== slide 16 ===
+太
+tài
+天氣太熱，我要喝飲料。
+Tiānqì tài rè, wǒ yào hē yǐnliào.
+Adv
+too
+=== slide 17 ===
+多
+duō
+Vs-pred
+many; much
+我的中文書很多，
+你要不要看？
+Wǒ de Zhōngwén shū hěn duō,
+nǐ yào bú yào kàn?
+=== slide 18 ===
+少
+shǎo
+Vs-pred
+less; little
+=== slide 19 ===
+麵
+miàn
+我爸爸喜歡吃飯，
+我媽媽喜歡吃麵。
+wǒ māma xǐhuān chī miàn.
+N
+noodles
+Wǒ bàba xǐhuān chī fàn,
+=== slide 20 ===
+好吃
+hǎochī
+這家餐廳的甜點很好吃。
+Zhè jiā cāntīng de tiándiǎn hěn hǎochī.
+Vs
+good to eat; delicious
+=== slide 21 ===
+好喝
+hǎohē
+這種飲料很好喝。
+Zhè zhǒng yǐnliào hěn hǎohē.
+Vs
+good to drink
+=== slide 22 ===
+了
+le
+我太累了，不想去玩。
+Wǒ tài lèi le, bù xiǎng qù wán.
+Ptc
+used after a Vs, preceded by 太
+=== slide 23 ===
+最
+zuì
+我爸爸、媽媽有三個孩子，
+我最愛看書。
+Wǒ bàba, māma yǒu sān ge háizi,
+Adv
+most
+wǒ zuì ài kàn shū.
+=== slide 24 ===
+賣
+mài
+這家餐廳賣飲料嗎？
+Zhè jiā cāntīng mài yǐnliào ma?
+V
+to sell
+=== slide 25 ===
+牛肉麵
+niúròu miàn
+N
+beef noodles
+=== slide 26 ===
+Topic,
+S+(Neg)+V
+蛋糕，
+我喜歡。
+I. Transposed Objects
+An object can be moved to the beginning of a sentence, and it then becomes a topic. A topic is a certain part we would like to emphasize in a sentence.
+(1) Singular Topic
+1. 茶，我喜歡；咖啡，我不喜歡。
+2. 這枝鉛筆，我要；那枝鉛筆，我不要。
+Chá, wǒ xǐhuān; kāfēi, wǒ bù xǐhuān.
+Zhè zhī qiānbǐ, wǒ yào; nà zhī qiānbǐ, wǒ bú yào.
+=== slide 27 ===
+(2)Plural Topic: When the topic is plural, 都 is used after the topic.
+I. Transposed objects
+3. A:你要哪個禮物？
+B:大的、小的，我都要。
+Nǐ yào nǎ ge lǐwù?
+Dà de, xiǎo de, wǒ dōu yào.
+Topic,
+S+都+(Neg)+V
+書、筆
+我都有。
+=== slide 28 ===
+4. A:你想吃哪種蛋糕？
+B:這兩種蛋糕，我都不想吃。
+Nǐ xiǎng chī nǎ zhǒng dàngāo?
+Zhè liǎng zhǒng dàngāo, wǒ dōu bù xiǎng chī.
+=== slide 29 ===
+B:___________________
+Nǐ xǐhuān hóngsè de yīfu ma?
+1. A:你喜歡紅色的衣服嗎？
+B:___________________
+Nǐ yào mǎi zhè zhǒng qiānbǐ ma?
+2. A:你要買這種鉛筆嗎？
+=== slide 30 ===
+B:______、_______，我__________。
+Nǐ xǐhuān chī shénme dōngxi?
+3. A:你喜歡吃什麼東西？
+Nǐ xǐhuān shénme shēngrì lǐwù?
+4. A:你喜歡什麼生日禮物？
+B:_____、______ 、______ ，我________。
+wǒ
+wǒ
+=== slide 31 ===
+S
+(A) Vs,
+也
+(A) Vs
+她
+很漂亮，
+也
+很可愛。
+II. Expressing “Too”, “Also” with 也
+也 is an adverb and is followed by a verb or a Vs.
+(1) When the subjects are the same
+S
+V(O),
+也
+V (O)
+我
+買書，
+也
+買筆。
+=== slide 32 ===
+S1
+(A)Vs,
+S2
+也
+(A)Vs
+這枝筆
+很便宜，
+那枝筆
+也
+很便宜。
+S1
+V(O),
+S2
+也
+V(O)
+我
+買書，
+他
+也
+買書。
+II. Expressing “Too”, “Also” with 也
+也 is an adverb and is followed by a verb or a Vs.
+(2) When the subjects are different
+=== slide 33 ===
+1. A:你喜歡什麼顏色？
+B:我喜歡紅色，也喜歡白色。
+2. A:你們要喝什麼飲料？
+B:他要喝奶茶，我也要喝奶茶。
+Nǐ xǐhuān shénme yánsè?
+Nǐmen yào hē shénme yǐnliào?
+Wǒ xǐhuān hóngsè, yě xǐhuān báisè.
+Tā yào hē nǎichá, wǒ yě yào hē nǎichá.
+=== slide 34 ===
+3. A:哪件衣服好看？
+B:這件衣服很好看，那件衣服也很好看。
+Nǎ jiàn yīfu hǎokàn?
+Zhè jiàn yīfu hěn hǎokàn, nà jiàn yīfu yě hěn hǎokàn.
+=== slide 35 ===
+B:________，__________。
+1. A:你要吃什麼？
+Shéi xǐhuān mǎi piányí de dōngxi?
+3. A:誰喜歡買便宜的東西？
+B:________，__________。
+B:________，__________。
+Nǐ yào chī shénme?
+2. A:那家餐廳什麼好吃？
+Nà jiā cāntīng shénme hǎochī?
+=== slide 36 ===
+1. A:今天天氣怎麼樣？
+B:今天太熱了。
+太
+Vs
+了
+太
+好
+了！
+太
+大
+了！
+III. Expressing “Excessively” with 太……了
+Jīntiān tiānqì zěnmeyàng?
+Jīntiān tài rè le.
+=== slide 37 ===
+太
+Vs
+了
+太
+好
+了！
+太
+大
+了！
+2. A:你今天好嗎？
+B:我今天太累了，現在很想睡覺。
+Nǐ jīntiān hǎo ma?
+Wǒ jīntiān tài lèi le, xiànzài hěn xiǎng shuìjiào.
+III. Expressing “Excessively” with 太……了
+=== slide 38 ===
+太
+Vs
+了
+太
+好
+了！
+太
+大
+了！
+3. A:那家餐廳的牛肉麵怎麼樣？
+B:太好吃了，我常常去吃。
+Nà jiā cāntīng de niúròu miàn zěnmeyàng?
+Tài hǎochī le, wǒ chángcháng qù chī.
+III. Expressing “Excessively” with 太……了
+=== slide 39 ===
+B:_________________。
+Zhēnzhū nǎichá zěnmeyàng?
+1. A:這件衣服怎麼樣？
+Tā xiànzài zěnmeyàng?
+2. A:他現在怎麼樣？
+B:_________________。
+3. A:珍珠奶茶怎麼樣？
+Zhè jiàn yīfu zěnmeyàng?
+B:__________，我和我的朋友都常常喝。
+wǒ hé wǒ de péngyǒu dōu chángcháng hē.
+=== slide 40 ===
+中明和友美點什麼？
+中明想一共兩百一十五塊，貴不貴？
+請問一碗牛肉麵賣一百塊錢，你想貴還是便宜？
+你喜歡吃什麼？喝什麼？
+你的國家(country)，男、女朋友一起吃飯，常常誰給錢？
+Zhōngmíng hé Yǒuměi diǎn shénme?
+Zhōngmíng xiǎng yígòng liǎng bǎi yīshíwǔ kuài, guì bú guì?
+Qǐngwèn yì wǎn niúròu miàn mài yì bǎi kuài qián, nǐ xiǎng guì háishì piányí?
+Nǐ xǐhuān chī shénme? Hē shénme?
+Nǐ de guójiā, nán, nǚ péngyǒu yìqǐ chīfàn, chángcháng shéi gěi qián?
+=== slide 41 ===
+點
+diǎn
+V
+to order from a menu
+=== slide 42 ===
+碗
+wǎn
+N/M
+bowl
+A:你想點什麼？
+B:我想點一碗牛肉麵。
+Nǐ xiǎng diǎn shénme?
+Wǒ xiǎng diǎn yì wǎn niúròu miàn.
+=== slide 43 ===
+杯
+bēi
+M
+cup of
+我要一杯珍珠奶茶。
+Wǒ yào yì bēi zhēnzhū nǎichá.
+=== slide 44 ===
+杯子
+bēizi
+N
+cup (M:個)
+=== slide 45 ===
+瓶子
+píngzi
+N
+bottle (M:個)
+=== slide 46 ===
+瓶
+píng
+你很渴嗎？我有一瓶
+飲料，你要不要喝？
+Nǐ hěn kě ma?  Wǒ yǒu yì píng
+M
+bottle of
+yǐnliào, nǐ yào bú yào hē?
+=== slide 47 ===
+女
+nǚ
+我的女朋友很喜歡喝珍珠奶茶。
+Wǒ de nǚ péngyǒu hěn xǐhuān hē
+N
+female
+zhēnzhū nǎichá.
+=== slide 48 ===
+男
+nán
+N
+male
+=== slide 49 ===
+位
+wèi
+我有一位英國老師和兩位日本老師。
+Wǒ yǒu yí wèi Yīngguó lǎoshī hé
+M
+honorific measure word for people
+liǎng wèi Rìběn lǎoshī.
+=== slide 50 ===
+紅茶
+hóngchá
+N
+black tea
+=== slide 51 ===
+綠茶
+lǜchá
+N
+green tea
+=== slide 52 ===
+綠色
+lǜsè
+N
+green color
+=== slide 53 ===
+綠
+lǜ
+N/Vs
+green
+=== slide 54 ===
+請
+qǐng
+請給我一杯綠茶。
+Qǐng gěi wǒ yì bēi lǜchá.
+V
+please
+=== slide 55 ===
+給
+gěi
+請給我一杯綠茶。
+Qǐng gěi wǒ yì bēi lǜchá.
+V
+to give
+=== slide 56 ===
+一共
+yígòng
+這些東西一共多少錢？
+Zhèxiē dōngxi yígòng duōshǎo qián?
+Adv
+altogether; in total
+=== slide 57 ===
+多少
+duōshǎo
+Zhèxiē dōngxi yígòng duōshǎo qián?
+N
+how many; how much
+這些東西一共多少錢？
+=== slide 58 ===
+百
+bǎi
+N
+hundred
+100
+=== slide 59 ===
+千
+qiān
+N
+thousand
+1000
+=== slide 60 ===
+萬
+wàn
+N
+ten thousand
+1000
+1000
+1000
+1000
+1000
+1000
+1000
+1000
+1000
+1000
+=== slide 61 ===
+零
+líng
+這些東西一共兩萬
+三千五百零五塊。
+Zhèxiē dōngxi yígòng liǎng wàn
+N
+zero
+sān qiān wǔ bǎi líng wǔ kuài.
+23,505
+=== slide 62 ===
+找錢
+zhǎoqián
+Tā zhǎo nǐ duōshǎo qián?
+V-sep
+to give change
+他找你多少錢？
+=== slide 63 ===
+您
+nín
+N
+you (honorific)
+=== slide 64 ===
+多
+duō
+這個杯子一百多塊錢。
+Zhè ge bēizi yì bǎi duō kuài qián.
+N
+more; over
+100
+1
+10
+10
+1
+1
+=== slide 65 ===
+I. Numerical System in Chinese
+千萬
+百萬
+十萬
+萬
+千,
+百
+十
+(個)
+7
+9
+5      0
+3       0      5
+9       0       0      0
+9       0       0      9
+1    0    5
+1    1    5
+8    5    0
+2,     0    0    5
+6,     5    0    0
+8,     0    0    0
+0,     5    0    0
+0,     0    0    0
+0,     0    0    0
+0,     0    0    0
+0,     0    0    0
+一百零五
+一百一十五
+八百五(十)
+兩千零五
+六千五(百)
+七萬八(千)
+九萬零五百
+五十萬
+三百零五萬
+九千萬
+九千零九萬
+=== slide 66 ===
+150     5,080     630,000       9,400,000
+1. Please read the following numbers.
+2. Read the following cell phone numbers.
+0930-252-242    0988-321-259
+0936-068-493    0955-734-068
+309     7,200     800,500     13,000,000
+=== slide 67 ===
+3 .Read the following nouns (with measure words).
+201 (杯子)      2,200 (老師)
+5,005 (人)       512,300 (錢)
+=== slide 68 ===
+二十多朵花 (21~29)
+一百多枝鉛筆  (101~199)
+三千多本書 (3,001~3,999)
+六萬多個學生 (60,001~69,999)
+Nu
+多
+M
+N
+十
+多
+個
+蛋糕
+èrshí duō duǒ huā
+yì bǎi duō zhī qiānbǐ
+sānqiān duō běn shū
+liù wàn duō ge xuéshēng
+II. Expressing “More Than” with 多
+多 Can be use to express the number is in excess of a certain amount.
+(1) Nu+多+M+N
+=== slide 69 ===
+Nu.
+多
+M
+N
+十
+多
+個
+蛋糕
+1. A:現在你有多少錢？
+B:五百多塊錢。(501~599)
+Xiànzài nǐ yǒu duōshǎo qián?
+Wǔ bǎi duō kuài qián.
+II.Expressing “More Than” with 多
+多 Can be use to express the number is in excess of a certain amount.
+(1) Nu+多+M+N
+=== slide 70 ===
+2. A:你們學校有多少學生？
+B:兩千多個。(2,001~2,999)
+Nǐmen xuéxiào yǒu duōshǎo xuéshēng?
+Liǎng qiān duō ge.
+II.Expressing “More Than” with 多
+多 Can be use to express the number is in excess of a certain amount.
+(1) Nu+多+M+N
+Nu.
+多
+M
+N
+十
+多
+個
+蛋糕
+=== slide 71 ===
+3.  A:這支手機多少錢？
+B:一萬多塊錢。
+Zhè zhī shǒujī duōshǎo qián?
+Yí wàn duō kuài qián.
+II.Expressing “More Than” with 多
+多 Can be use to express the number is in excess of a certain amount.
+(1) Nu+多+M+N
+Nu.
+多
+M
+N
+十
+多
+個
+蛋糕
+=== slide 72 ===
+B:_________________。
+Yígòng duōshǎo rén?
+1. A:一共多少人？
+Liǎng bēi hóngchá duōshǎo qián?
+2. A:兩杯紅茶多少錢？
+B:_________________。
+3. A:這件衣服多少錢？
+Zhè jiàn yīfu duōshǎo qián?
+B:_______________________。
+=== slide 73 ===
+Nu.
+M
+多
+(N)
+十
+個
+多
+(蛋糕)
+五
+塊
+多
+(錢)
+十一
+點
+多
+II. Expressing “More Than” with 多
+In this from 多 indicates a vague amount which is between ‘‘one’’ and ‘‘zero’’
+(2) Nu+ M+多+ N
+=== slide 74 ===
+兩個多星期(2~3)
+七個多月(7~8)
+四歲多(4~5)
+十二塊多(錢) ($12~13)
+liǎng ge duō xīngqí
+qī ge duō yuè (7~8)
+sì suì duō
+shíèr kuài duō (qián)
+II. Expressing “More Than” with 多
+In this from 多 indicates a vague amount which is between ‘‘one’’ and ‘‘zero’’
+(2) Nu+ M+多+ N
+=== slide 75 ===
+1. A:現在幾點？
+B:_________________。
+2. A:李(Lǐ)先生的孩子幾歲？
+B:________________
+Xiànzài jǐ diǎn?
+Lǐ xiānshēng de háizi jǐ suì?
+=== slide 76 ===
+3. A:這些東西一共多少錢？
+Zhèxiē dōngxi yígòng duōshǎo qián?
+B:_______________________。
+=== slide 77 ===
+台灣的夏天很熱，很多人都喜歡做什麼？
+台灣的飲料店賣哪些飲料？
+你喜歡喝飲料店的哪種飲料？
+你國家(country)的人夏天喜歡吃什麼？喝什麼？
+你國家(country)的人冬天喜歡吃什麼？喝什麼？
+Táiwān de xiàtiān hěn rè, hěn duō rén dōu xǐhuān zuò shénme?
+Táiwān de yǐnliào diàn mài nǎ xiē yǐnliào?
+Nǐ xǐhuān hē yǐnliào diàn de nǎ zhǒng yǐnliào?
+Nǐ guójiā de rén xiàtiān xǐhuān chī shénme? Hē shénme?
+Nǐ guójiā de rén dōngtiān xǐhuān chī shénme? Hē shénme?
+=== slide 78 ===
+夏天
+xiàtiān
+N
+summer
+=== slide 79 ===
+春天
+chūntiān
+N
+spring
+=== slide 80 ===
+秋天
+qiūtiān
+N
+autumn; fall
+秋天的天氣最好，不冷也不熱。
+Qiūtiān de tiānqì zuì hǎo, bù lěng yě bú rè.
+=== slide 81 ===
+N
+winter
+冬天
+dōngtiān
+=== slide 82 ===
+店/
+商店
+diàn/
+shāngdiàn
+N
+store; shop (M:家)
+這家商店的東西很便宜。
+Zhè jiā shāngdiàn de dōngxi hěn piányí.
+=== slide 83 ===
+果汁
+guǒzhī
+N
+juice (M:杯/瓶)
+=== slide 84 ===
+牛奶
+niúnǎi
+你要果汁還是牛奶？
+Nǐ yào guǒzhī háishì niúnǎi?
+N
+milk (M:杯/瓶)
+=== slide 85 ===
+有的
+yǒude
+Det
+some; some of
+這些水果，有的不甜，我不想吃。
+Zhèxiē shuǐguǒ,    yǒude bù tián,
+wǒ bù xiǎng chī.
+=== slide 86 ===
+有的
+yǒude
+Det
+some; some of
+我的同學，有的愛喝咖啡，有的愛喝茶。
+Wǒ de tóngxué, yǒude ài hē kāfēi, yǒude ài hē chá.
+=== slide 87 ===
+每
+měi
+我每個星期都有中文課。
+Wǒ měi ge xīngqí dōu yǒu Zhōngwén kè.
+Det
+every; each; per
+七月
+星期一
+星期二
+星期三
+星期四
+星期五
+星期六
+星期日
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+中文課
+中文課
+中文課
+中文課
+中文課
+中文課
+中文課
+中文課
+中文課
+中文課
+中文課
+中文課
+中文課
+中文課
+中文課
+中文課
+中文課
+中文課
+中文課
+中文課
+中文課
+中文課
+中文課
+=== slide 88 ===
+天
+tiān
+我爸爸每天早上都喝一杯咖啡。
+Wǒ bàba měi tiān zǎoshàng dōu hē
+N/M
+day
+yì bēi kāfēi.

@@ -1,0 +1,913 @@
+{
+ "lessonId": "b1l2",
+ "items": [
+  {
+   "text": "你幾點去學校？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你好，我是小林友美。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "小林友美",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "李中明",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "王宜文",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "幾",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "現在幾點?",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "點",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "點鐘",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "現在",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "現在幾點鐘？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "去",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "學校",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "媽媽",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "爸爸",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "孩子",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "今天",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "星期",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "月",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "號",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "日",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "今天是五月十七日。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "星期天",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "早上",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "有",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "沒",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "課",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我今天早上沒有課。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "圖書館",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你幾點去圖書館？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "中午",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "回",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你中午回家嗎？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "家",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "家人",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "下午",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "上午",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "下課",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "上課",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "分",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我八點十分去學校。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "幾點鐘",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "明天",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "昨天",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你昨天幾點回家？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "週末",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "要",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你要水嗎？我要喝珍珠奶茶。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "來",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "他今天不來學校嗎？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "啊",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "的",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "生日",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "快樂",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "生日快樂！",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "晚上",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "問題",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你們有問題嗎？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "沒問題",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "明天見",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "再見",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "做",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你今天要做什麼？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "歲",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我爸爸五十歲，我媽媽四十八歲。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "起床",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我今天七點起床。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "午飯",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "早飯",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "晚飯",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "飯",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "做飯",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我很喜歡做飯。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "睡覺",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "宜文昨天幾點睡覺？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "忙",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "媽媽忙不忙？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "累",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "中明今天很累。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "老師",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "學生",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "他",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "是",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你們",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我們",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "他們",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "人",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "不",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "先生",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "小姐",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "太太",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "新",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "同學",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "她",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "誰",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "叫",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "姓",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "很",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "可愛",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "哪",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "國",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "妳",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "知道",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "嗎",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "日本",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "臺灣",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "中國",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "美國",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "英國",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "漂亮",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "什麼",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "名字",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "姓名",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "呢",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "印尼",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "喜歡",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你好",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "好",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "請問",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "大家",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "朋友",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "愛",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "吃",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "水果",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "水",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "喝",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "茶",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "謝謝",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "不客氣",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "珍珠奶茶",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "奶茶",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "自我介紹",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "早安",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "午安",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "晚安",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "王",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "李",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "高",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "宜文",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "中明",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "友美",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "小林",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "家樂",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "台",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "也",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "喔",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "對",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "覺得",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "現在(是)幾點(幾分)？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "現在(是)十點十五分。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "今天(是)星期幾？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "今天(是)星期一。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "今天(是)幾月幾號？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "今天(是)十二月七號。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "現在（是）幾點(幾分)？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "今天（是）星期幾？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "今天（是）幾月幾號？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我九點三十分上課。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "他今天沒有課。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你今天幾點下課？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你星期幾不去學校？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你幾月幾號去日本？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我們有新同學。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "王先生有孩子嗎？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "王先生沒有孩子。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你今天有課嗎？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我今天下午有課。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你有美國朋友嗎？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你有手機嗎？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "誰有水？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你的手機很新。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "他的孩子很可愛嗎？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我的英國朋友不喜歡喝奶茶。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "媽媽喜歡喝奶茶。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你要去老師家嗎？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你要吃水果嗎？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你喜歡來學校嗎？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你愛喝什麼？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "老師忙不忙？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "他有沒有台灣朋友？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你喜(歡)不喜歡喝茶？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "中明星期一去學校嗎？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "中明幾點去圖書館？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "中明中午回家嗎？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "中明星期一下午有課嗎？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "中明幾點下課？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "中明、友美今天去宜文家嗎？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "宜文的生日是幾月幾號星期幾？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "友美明天幾點去宜文家？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "友美幾歲？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "友美幾點上課？幾點下課？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "友美下午一點做什麼？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "友美幾點睡覺？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "九",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "三",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "十",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "手",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "機",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "灣",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "五",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "七",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "八",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "現在(是)十點十五分。",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "今天(是)星期一。",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "今天(是)十二月七號。",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "王先生有孩子嗎？",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "你今天有課嗎？",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "你幾點去圖書館？",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "我八點去圖書館。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你今天幾點下課？",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "我今天八點下課。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你星期幾不去學校？",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "我星期三不去學校。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你幾月幾號去日本？",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "我五月六號去日本。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你有美國朋友嗎？",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "我有美國朋友。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你有手機嗎？",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "我有手機。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你要去老師家嗎？",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "我要去老師家。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你好！",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "你好！",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "謝謝你！再見！",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "再見！",
+   "voice": "zh-TW-HsiaoChenNeural"
+  }
+ ]
+}

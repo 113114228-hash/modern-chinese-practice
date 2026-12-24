@@ -1,0 +1,722 @@
+=== slide 1 ===
+第九課 我的中文課
+wǒ de Zhōngwén kè
+Dì jiǔ kè
+你好
+=== slide 2 ===
+1. 他們要找家樂做什麼？
+2. 他們為什麼現在不去找家樂？
+3. 從四點到五點半，國安在做什麼？
+4. 從四點到五點半，友美要做什麼？
+Tāmen yào zhǎo Jiālè zuò shénme?
+Tāmen wèishénme xiànzài bú qù zhǎo Jiālè?
+Cóng sì diǎn dào wǔ diǎn bàn, Guó'ān zài zuò shénme?
+Cóng sì diǎn dào wǔ diǎn bàn, Yǒuměi yào zuò shénme?
+短文一
+=== slide 3 ===
+句子
+jùzi
+N
+sentence (M: 個)
+妹妹喜歡穿黃色的裙子。
+句子
+=== slide 4 ===
+意思
+yìsi
+這個句子的意思是什麼？
+妳知道嗎？
+Zhè ge jùzi de yìsi shì shénme?
+N
+meaning
+Nǐ zhīdào ma?
+=== slide 5 ===
+懂
+dǒng
+這些中文句子不難，我都懂。
+Zhè xiē Zhōngwén jùzi bù nán, wǒ dōu dǒng.
+Vst
+to understand
+=== slide 6 ===
+教
+jiāo
+張老師教我們中文。
+Zhāng lǎoshī jiāo wǒmen Zhōngwén.
+V
+to teach
+你好
+你好
+=== slide 7 ===
+真的
+zhēnde
+A：我妹妹說這件衣服很好看，
+你覺得呢？
+B：這件衣服真的很好看！
+Wǒ mèimei shuō zhè jiàn yīfu hěn hǎokàn,
+Adv
+really; truly
+Zhè jiàn yīfu zhēnde hěn hǎokàn!
+nǐ juéde ne?
+=== slide 8 ===
+問
+wèn
+這個問題太難，我要去問老師。
+Zhè ge wèntí tài nán, wǒ yào qù wèn lǎoshī.
+V
+to ask (a question)
+=== slide 9 ===
+非常
+fēicháng
+那條裙子很漂亮，可是非常貴。
+Nà tiáo qúnzi hěn piàoliàng, kěshì fēicháng guì.
+Adv
+very
+5600元
+=== slide 10 ===
+聰明
+cōngmíng
+我弟弟很聰明，
+學電腦學得非常快。
+Wǒ dìdi hěn cōngmíng,
+Vs
+smart
+xué diànnǎo xué de fēicháng kuài.
+=== slide 11 ===
+那(麼)
+nà(me)
+你不想坐公車，
+那(麼)我們坐計程車吧。
+Nǐ bù xiǎng zuò gōngchē,
+Conj
+then
+nà (me) wǒmen zuò jìchéngchē ba.
+=== slide 12 ===
+在
+zài
+你看，他們在跳舞，
+跳得真好看！
+Nǐ kàn, tāmen zài tiàowǔ,
+Adv
+in the process of doing something
+tiào de zhēn hǎokàn!
+=== slide 13 ===
+書法
+shūfǎ
+N
+calligraphy
+=== slide 14 ===
+毛筆
+máobǐ
+我明天要上書法課，
+現在要去買毛筆！
+Wǒ míngtiān yào shàng shūfǎ kè,
+N
+writing brush (M:枝)
+xiànzài yào qù mǎi máobǐ!
+=== slide 15 ===
+宿舍
+sùshè
+我很累，想回宿舍休息。
+Wǒ hěn lèi, xiǎng huí sùshè xiūxí.
+N
+dorm; dormitory
+=== slide 16 ===
+功課
+gōngkè
+N
+homework
+=== slide 17 ===
+作業
+zuòyè
+中文老師每天都給我們作業。
+Zhōngwén lǎoshī měitiān dōu gěi wǒmen zuòyè.
+N
+homework
+=== slide 18 ===
+再
+zài
+我要先回家，再去圖書館。
+Wǒ yào xiān huí jiā, zài qù túshūguǎn.
+Adv
+then
+(used in “first……,then……” pattern)
+先
+再
+=== slide 19 ===
+S
+在
+V(O)
+他們
+在
+打籃球。
+1.A：你在做什麼？
+B：我在做功課。
+Wǒ zài zuò gōngkè.
+I. “在 V” Indicating Ongoing Actions
+“在 V” indicates the progressive aspect of an action.
+Nǐ zài zuò shénme?
+=== slide 20 ===
+3.A：你哥哥在做什麼？
+B：他在運動。
+Tā zài yùndòng.
+Nǐ gēge zài zuò shénme?
+2.A：他們在做什麼？
+B：他們在騎腳踏車。
+Tāmen zài qí jiǎotàchē.
+Tāmen zài zuò shénme?
+=== slide 21 ===
+1. A:他們在做什麼？
+B:___________________。
+Tāmen zài zuò shénme?
+2. A:___________________？
+B:他們在跳日本舞。
+Tāmen zài tiào Rìběn wǔ.
+=== slide 22 ===
+3. A:這個孩子在做什麼？
+B:_________________。
+Zhè ge háizi zài zuò shénme?
+=== slide 23 ===
+2. A：你今天幾點有課？
+B：今天我從早上九點到下午五點都有課。
+Jīntiān wǒ cóng zǎoshàng jiǔ diǎn dào xiàwǔ wǔ diǎn dōu yǒu kè.
+II. 從……到……（時間）
+Indicating “from…to…”, 從……到……can be used for a temporal duration of time.
+Nǐ jīntiān jǐ diǎn yǒu kè?
+1.這裡的春天是從二月到四月。
+Zhèlǐ de chūntiān shì cóng èr yuè dào sì yuè.
+=== slide 24 ===
+3.A：我明天要跟國安去吃飯，
+你要一起去嗎？
+B：我明天從早上到晚上都沒有空，
+後天可以嗎？
+Wǒ míngtiān cóng zǎoshàng dào wǎnshàng dōu méiyǒu kòng,
+II. 從……到……（時間）
+Wǒ míngtiān yào gēn Guó’ān qù chīfàn,
+nǐ yào yìqǐ qù ma?
+hòutiān kěyǐ ma?
+=== slide 25 ===
+1.A：這家餐廳哪天要休息？
+B：_______________。（二月五號～二月二十號）
+Zhè jiā cāntīng nǎ tiān yào xiūxí?
+(èr yuè wǔ hào ~ èr yuè èrshí hào)
+2.A：棒球比賽的時間是從幾點到幾點？
+B：_______________________。
+Bàngqiú bǐsài de shíjiān shì cóng jǐ diǎn dào jǐ diǎn?
+=== slide 26 ===
+3.A：他從2013年到2017年都在法國學畫畫嗎？
+B：____________________。
+Tā cóng 2013 nián dào 2017 nián dōu zài Fǎguó xué huàhuà ma?
+=== slide 27 ===
+1. A：你們兩個人，誰先說？
+B：他先說，我再說。
+Tā xiān shuō, wǒ zài shuō.
+III. 先……再…… (First…, then…)
+先……再……is a pattern used for sequencing events, much like “First …, then…”. If the subjects are the same, then omit the second one.
+Nǐmen liǎng ge rén, shéi xiān shuō?
+S1
+先
+V1(O1)
+S2
+再
+V2(O2)
+姐姐
+先
+唱，
+妹妹
+再
+唱。
+他
+先
+打網球，
+再
+游泳。
+=== slide 28 ===
+3.A：你明天想要做什麼？
+B：我想先去百貨公司買東西，再去朋友家。
+Wǒ xiǎng xiān qù bǎihuògōngsī mǎi dōngxi, zài qù péngyǒu jiā.
+Nǐ míngtiān xiǎng yào zuò shénme?
+2.A：我要怎麼到那家飯店？
+B：你要先坐捷運，再坐公車。
+Nǐ yào xiān zuò jiéyùn, zài zuò gōngchē.
+Wǒ yào zěnme dào nà jiā fàndiàn?
+=== slide 29 ===
+1.A：你明天下午要上什麼課？
+B：我先____________，再_____________。
+Nǐ míngtiān xiàwǔ yào shàng shénme kè?
+Wǒ xiān
+2.A：你們週末想去哪裡？
+B：我們先去_________，再去__________好不好？
+Nǐmen zhōumò xiǎng qù nǎlǐ?
+Wǒmen xiān qù
+zài
+zài qù
+hǎo bù hǎo?
+=== slide 30 ===
+3.A：你不去吃晚飯嗎？
+B：______________，_______________。
+Nǐ bú qù chī wǎnfàn ma?
+=== slide 31 ===
+1. 為什麼他們要看書？
+2. 他們想在哪裡看書？
+3. 家樂為什麼不能去看書？
+4. 他們想要怎麼做？
+Wèishénme tāmen yào kànshū?
+Tāmen xiǎng zài nǎlǐ kànshū?
+Tāmen xiǎng yào zěnme zuò?
+Jiālè wèishénme bù néng qù kànshū?
+短文二
+=== slide 32 ===
+對面
+duìmiàn
+那家咖啡廳在郵局對面。
+Nà jiā kāfēitīng zài yóujú duìmiàn.
+N
+across from
+咖啡廳
+郵局
+=== slide 33 ===
+中間
+zhōngjiān
+我媽媽的花店在百貨公司
+和超級市場中間。
+Wǒ māma de huādiàn zài bǎihuògōngsī
+N
+among; between; middle
+hé chāojíshìchǎng zhōngjiān.
+超級市場
+花店
+百貨公司
+=== slide 34 ===
+教室
+jiàoshì
+他不在教室裡上課，
+那他在哪裡？
+nà tā zài nǎlǐ?
+N
+classroom (M: 間)
+Tā bú zài jiàoshì lǐ shàngkè,
+=== slide 35 ===
+能
+néng
+我現在有課，不能去他家。
+Wǒ xiànzài yǒu kè, bù néng qù tā jiā.
+Vaux
+can; to be able to
+=== slide 36 ===
+用
+yòng
+我不太會用這個牌子的電腦，
+你可以教我嗎?
+Wǒ bú tài huì yòng zhè ge páizi de diànnǎo,
+V
+to use
+nǐ kěyǐ jiāo wǒ ma?
+=== slide 37 ===
+班
+bān
+我們班有十個學生。
+Wǒmen bān yǒu shí ge xuéshēng.
+N
+class
+=== slide 38 ===
+禮拜
+lǐbài
+這個禮拜我有很多功課，
+不能跟你去玩。
+Zhè ge lǐbài wǒ yǒu hěn duō gōngkè,
+N
+week
+bù néng gēn nǐ qù wán.
+一
+二
+三
+四
+五
+六
+日
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+=== slide 39 ===
+語言
+yǔyán
+你會說幾種語言？
+Nǐ huì shuō jǐ zhǒng yǔyán?
+N
+language (M:種/國)
+by riajulislam,  rizal2109, Atif Arshad, Laisa Islam Ani
+from Flaticon
+=== slide 40 ===
+別的
+biéde
+我只想喝茶，別的飲料
+我都不想喝。
+Wǒ zhǐ xiǎng hē chá, biéde yǐnliào
+Det
+other; else
+wǒ dōu bù xiǎng hē.
+=== slide 41 ===
+別人
+biérén
+這裡只有我，沒有別人。
+Zhèlǐ zhǐyǒu wǒ, méiyǒu biérén.
+N
+others
+=== slide 42 ===
+比較
+bǐjiào
+最近天氣比較熱，
+我不常去運動。
+Zuìjìn tiānqì bǐjiào rè,
+Adv
+relatively; comparatively
+wǒ bù cháng qù yùndòng.
+=== slide 43 ===
+也許
+yěxǔ
+她明天也許有空，我們
+可以請她一起來喝咖啡。
+Tā míngtiān yěxǔ yǒukòng, wǒmen
+Adv
+maybe; perhaps
+kěyǐ qǐng tā yìqǐ lái hē kāfēi.
+=== slide 44 ===
+希望
+xīwàng
+我希望明年可以去英國
+學英文。
+Wǒ xīwàng míngnián kěyǐ qù Yīngguó
+Vst
+to hope
+xué Yīngwén.
+=== slide 45 ===
+期中考
+qízhōngkǎo
+Phrase
+midterm test
+=== slide 46 ===
+語言
+交換
+yǔyán jiāohuàn
+Phrase
+language exchange
+by IYAHICON, Nikita Golubev
+from Flaticon
+=== slide 47 ===
+I. Vaux 能
+(1) 能 physical capability
+1.鳥能飛，人不能飛。
+Niǎo néng fēi, rén bù néng fēi.
+2.他現在只能走，不能跑。
+Tā xiànzài zhǐ néng zǒu, bù néng pǎo.
+3.我不能喝太多咖啡，因為不能睡覺。
+Wǒ bù néng hē tài duō kāfēi, yīnwèi bù néng shuìjiào.
+=== slide 48 ===
+1. A:他現在能說話嗎？
+B:____________________。
+Tā xiànzài néng shuōhuà ma?
+2. A:他現在能打球嗎？
+B:___________________。
+Tā xiànzài néng dǎ qiú ma?
+=== slide 49 ===
+3. A:你一天能喝多少咖啡？
+B:____________________。
+Nǐ yì tiān néng hē duōshǎo kāfēi?
+=== slide 50 ===
+(2) 能 (permission)
+When indicating permission, 能could be replaced with 可以.
+It is commonly used in question forms or negative forms.
+1.現在是上課時間，老師說我們不能看手機。
+Xiànzài shì shàngkè shíjiān, lǎoshī shuō wǒmen bù néng kàn shǒujī.
+2. A：在捷運上能吃東西嗎？
+B：不可以吃東西。
+Bù kěyǐ chī dōngxi.
+Zài jiéyùn shàng néng chī dōngxi ma?
+=== slide 51 ===
+3. A：我能在這裡用電腦嗎？
+B：可以，沒問題。
+Kěyǐ, méi wèntí.
+Wǒ néng zài zhèlǐ yòng diànnǎo ma?
+(2) 能 (permission)
+When indicating permission, 能could be replaced with 可以.
+It is commonly used in question forms or negative forms.
+=== slide 52 ===
+1. A：我能不能開妳的車？
+B：________________________。
+Wǒ néng bù néng kāi nǐ de chē?
+2. A：在圖書館裡我們能不能說話？
+B：________________________。
+Zài túshūguǎn lǐ wǒmen néng bù néng shuōhuà?
+=== slide 53 ===
+3. A：為什麼我們不能在樓上跳舞？
+B：________________________。
+Wèishénme wǒmen bù néng zài lóushàng tiàowǔ?
+=== slide 54 ===
+(3) 能 (possibility due to objective factors)
+能 can indicate possibility due to objective factors which are related to      the occurrence of particular events, not inherent in the speakers.
+1.今天我有中文課，不能跟你們去玩。
+Jīntiān wǒ yǒu Zhōngwén kè, bù néng gēn nǐmen qù wán.
+2. A：那個地方很遠，我們十點鐘能到嗎？
+B：沒問題，坐捷運很快。
+Méi wèntí, zuò jiéyùn hěn kuài.
+Nà ge dìfāng hěn yuǎn,  wǒmen shí diǎnzhōng néng dào ma?
+=== slide 55 ===
+3. A:明天他能來嗎？
+B:他不能來，因為他女朋友的媽媽要請他吃飯。
+Tā bù néng lái, yīnwèi tā nǚ péngyǒu de māma yào qǐng tā chīfàn.
+Míngtiān tā néng lái ma?
+(3) 能 (possibility due to objective factors)
+能can indicate possibility due to objective factors which are related to      the occurrence of particular events, not inherent in the speakers.
+=== slide 56 ===
+1.A：今天晚上你要不要跟我去百貨公司？
+B：我今天有很多功課，________________。
+Jīntiān wǎnshàng nǐ yào bú yào gēn wǒ qù bǎihuògōngsī?
+Wǒ jīntiān yǒu hěn duō gōngkè
+2.A：上課時間快到了，你坐計程車到學校去吧。
+B：太貴了，我的錢不多，________________。
+Shàngkè shíjiān kuài dào le, nǐ zuò jìchéngchē dào xuéxiào qù ba.
+Tài guì le, wǒ de qián bù duō
+=== slide 57 ===
+3.A：聽說你家附近有郵局，__________？
+B：好，沒問題，我明天幫你寄。
+Tīngshuō nǐ jiā fùjìn yǒu yóujú
+Hǎo, méi wèntí, wǒ míngtiān bāng nǐ jì.
+=== slide 58 ===
+1. A：誰比較瘦？
+B：姊姊比較瘦，妹妹比較胖。
+Jiějie bǐjiào shòu, mèimei bǐjiào pàng.
+II. Implicit Comparison with 比較
+比較 is used to express implicit comparison. If both subjects are known from the context, we can  just use the “比較Vs” pattern.
+Shéi bǐjiào shòu?
+S
+(V+得)
+比較
+Vs
+今天的天氣
+比較
+熱。
+哥哥
+跑得
+比較
+快。
+=== slide 59 ===
+3.A：你們兩個人，誰唱歌唱得比較好聽？
+B：我覺得他唱得比較好聽。
+Wǒ juéde tā chàng de bǐjiào hǎotīng.
+Nǐmen liǎng ge rén, shéi chànggē chàng de bǐjiào hǎotīng?
+2.A：坐飛機比較舒服，還是坐車比較舒服？
+B：我覺得坐飛機比較舒服。
+Wǒ juéde zuò fēijī bǐjiào shūfu.
+Zuò fēijī bǐjiào shūfu, háishì zuò chē bǐjiào shūfu?
+=== slide 60 ===
+1.A：你覺得誰跳舞跳得比較好？
+B：____________________。
+Nǐ juéde shéi tiàowǔ tiào de bǐjiào hǎo?
+2.A：你覺得哪件衣服比較好看？
+B：____________________。
+Nǐ juéde nǎ jiàn yīfu bǐjiào hǎokàn?
+=== slide 61 ===
+3.A：國安的房間大，還是中明的房間大？
+B：_____________________。
+Guó’ān de fángjiān dà, háishì Zhōngmíng de fángjiān dà?
+=== slide 62 ===
+1. 這學期開始，他早上做什麼？
+2. 這學期開始，他下午做什麼？
+3. 為什麼他的中文進步了？
+4. 因為期中考快要到了，所以每天晚上他做什麼？
+Zhè xuéqí kāishǐ, tā zǎoshàng zuò shénme?
+Wèishéme tā de Zhōngwén jìnbù le?
+Yīnwèi qízhōngkǎo kuàiyào dào le, suǒyǐ měitiān wǎnshàng tā zuò shénme?
+Zhè xuéqí kāishǐ, tā xiàwǔ zuò shénme?
+短文
+=== slide 63 ===
+學期
+xuéqí
+N
+semester
+=== slide 64 ===
+開始
+kāishǐ
+新學期快要開始了。
+我們每天八點四十分開始上課。
+Xīn xuéqí kuàiyào kāishǐ le. Wǒmen
+Vp
+to start; to begin
+měitiān bā diǎn sìshí fēn kāishǐ shàngkè.
+=== slide 65 ===
+華語
+Huáyǔ
+你覺得華語好學嗎？
+Nǐ juéde Huáyǔ hǎo xué ma?
+N
+Chinese language
+你好
+你的名字叫什麼?
+=== slide 66 ===
+寫
+xiě
+我每天下午一點開始寫功課。
+Wǒ měitiān xiàwǔ yì diǎn kāishǐ xiě gōngkè.
+V
+to write
+=== slide 67 ===
+練習
+liànxí
+V
+to practice
+=== slide 68 ===
+日文
+Rìwén
+我常常跟日本朋友練習說日文。
+Wǒ chángcháng gēn Rìběn péngyǒu liànxí shuō Rìwén.
+N
+Japanese language
+by riajulislam
+from Flaticon
+=== slide 69 ===
+讀書
+dúshū
+V-sep
+to study
+=== slide 70 ===
+讀
+dú
+V
+to study
+=== slide 71 ===
+進步
+jìnbù
+姐姐每天晚上都讀書，
+她進步了很多。
+Jiějie měitiān wǎnshàng dōu dúshū,
+Vp
+to improve
+tā jìnbù le hěn duō.
+by Parzival’ 1997
+from Flaticon
+=== slide 72 ===
+下
+xià
+聽說下星期一我們要用別的教室，
+你知道是哪間教室嗎？
+Tīngshuō xià xīngqí yī wǒmen yào yòng biéde jiàoshì,
+Det
+next
+nǐ zhīdào shì nǎ jiān jiàoshì ma?
+一
+二
+三
+四
+五
+六
+日
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+=== slide 73 ===
+上
+shàng
+Det
+last
+一
+二
+三
+四
+五
+六
+日
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+=== slide 74 ===
+緊張
+jǐnzhāng
+我不懂他的意思，不知道應該說什麼，所以有點兒緊張。
+Wǒ bù dǒng tā de yìsi, bù zhīdào yīnggāi
+Vs
+nervous
+shuō shénme, suǒyǐ yǒudiǎnr jǐnzhāng.
+=== slide 75 ===
+字
+zì
+我會寫三百多個中國字。
+Wǒ huì xiě sānbǎi duō ge Zhōngguó zì.
+N
+character (M:個)
+by rizal2109
+from Flaticon
+=== slide 76 ===
+考試
+kǎoshì
+明天要考試，每個學生都很緊張。
+Míngtiān yào kǎoshì, měi ge xuéshēng dōu hěn jǐnzhāng.
+V-sep/N
+to test; to quiz/exam
+今天的考試不難，大家都考得不錯。
+Jīntiān de kǎoshì bù nán, dàjiā dōu kǎo de búcuò.
+=== slide 77 ===
+考
+kǎo
+老師明天要考三十個中國字，
+我應該開始練習了。
+Lǎoshī míngtiān yào kǎo sānshí ge Zhōngguó zì,
+V
+test; quiz
+wǒ yīnggāi kāishǐ liànxí le.

@@ -1,0 +1,733 @@
+=== slide 1 ===
+第三課 買生日禮物
+Dì   sān   kè       mǎi  shēngrì   lǐwù
+=== slide 2 ===
+1. 明天是誰的生日？
+2. 中明想送友美什麼禮物？
+3. 宜文想買幾本書？
+Míngtiān shì shéi de shēngrì?
+Zhōngmíng xiǎng sòng Yǒuměi shénme lǐwù?
+Yíwén xiǎng mǎi jǐ běn shū?
+=== slide 3 ===
+買
+mǎi
+你今天要買什麼？
+Nǐ jīntiān yào mǎi shénme?
+V
+to buy
+by Freepik
+from Flaticon
+=== slide 4 ===
+禮物
+lǐwù
+我要去買禮物。
+Wǒ yào qù mǎi lǐwù.
+N
+gift (M:個)
+by Iconpro86
+from Flaticon
+=== slide 5 ===
+想(要)
+xiǎng(yào)
+我想喝珍珠奶茶。
+Wǒ xiǎng hē zhēnzhū nǎichá.
+Vaux
+to want to; would like to
+=== slide 6 ===
+送
+sòng
+明天是媽媽的生日，你想送她什麼禮物？
+Míngtiān shì māma de shēngrì,
+V
+to give as a present
+nǐ xiǎng sòng tā shénme lǐwù?
+by Earthz Stocker
+from Flaticon
+=== slide 7 ===
+個
+ge
+我有一個英國朋友。
+Wǒ yǒu yí ge Yīngguó péngyǒu.
+M
+general measure word
+=== slide 8 ===
+看
+kàn
+他很喜歡看書。
+Tā hěn xǐhuān kànshū.
+V
+to read; to look; to watch
+=== slide 9 ===
+書
+shū
+他很喜歡看書。
+Tā hěn xǐhuān kànshū.
+N
+book (M:本 běn)
+by popo2021
+from Flaticon
+=== slide 10 ===
+兩
+liǎng
+我想買兩本中文書、一本英文書。
+Wǒ xiǎng mǎi liǎng běn Zhōngwén shū,
+N
+two (for quantity)
+yì běn Yīngwén shū.
+=== slide 11 ===
+本
+běn
+我想買兩本中文書、一本英文書。
+Wǒ xiǎng mǎi liǎng běn Zhōngwén shū,
+M
+measure word for books
+yì běn Yīngwén shū.
+=== slide 12 ===
+中文
+Zhōngwén
+我想買兩本中文書、一本英文書。
+Wǒ xiǎng mǎi liǎng běn Zhōngwén shū,
+N
+Chinese
+yì běn Yīngwén shū.
+by Iconpro86
+from Flaticon
+=== slide 13 ===
+英文
+Yīngwén
+我想買兩本中文書、一本英文書。
+Wǒ xiǎng mǎi liǎng běn Zhōngwén shū,
+N
+English
+yì běn Yīngwén shū.
+=== slide 14 ===
+一些
+yìxiē
+我有一些中文書。
+Wǒ yǒu yìxiē Zhōngwén shū.
+Det
+some (for quantity)
+=== slide 15 ===
+花
+huā
+N
+flower (M:朵duǒ)
+=== slide 16 ===
+朵
+duǒ
+我送媽媽一朵花。
+Wǒ sòng māma yì duǒ huā.
+M
+measure word for flowers
+=== slide 17 ===
+和
+hé/hàn
+他送我花和一本書。
+Tā sòng wǒ huā hé yì běn shū.
+Conj
+and
+=== slide 18 ===
+大
+dà
+我要買大蛋糕，
+不要買小蛋糕。
+Wǒ yào mǎi dà dàngāo,
+Vs
+big
+bú yào mǎi xiǎo dàngāo.
+by Freepik, Iconpro86
+from Flaticon
+=== slide 19 ===
+小
+xiǎo
+我要買大蛋糕，
+不要買小蛋糕。
+Wǒ yào mǎi dà dàngāo,
+Vs
+small
+bú yào mǎi xiǎo dàngāo.
+by Freepik, Iconpro86
+from Flaticon
+=== slide 20 ===
+蛋糕
+dàngāo
+N
+cake (M:個)
+我要買大蛋糕，
+不要買小蛋糕。
+Wǒ yào mǎi dà dàngāo,
+bú yào mǎi xiǎo dàngāo.
+by Park Jisun
+from Flaticon
+=== slide 21 ===
+蛋
+dàn
+我要買蛋。
+Wǒ yào mǎi dàn.
+N
+egg (M:個)
+by Iconpro86
+from Flaticon
+=== slide 22 ===
+一起
+yìqǐ
+昨天我們一起去圖書館。
+Zuótiān wǒmen yìqǐ qù túshūguǎn.
+Adv
+together
+=== slide 23 ===
+啊
+ā
+好啊，我們一起吃蛋糕。
+Hǎo ā, wǒmen yìqǐ chī dàngāo.
+Ptc
+phrase final particle, indicating affirmation
+=== slide 24 ===
+Nu
+M
+N
+一
+個
+蛋糕
+兩
+本
+書
+幾
+朵
+花？
+I. Measure Words
+1. A：你有幾個台灣朋友？
+B：我有三個台灣朋友。
+Nǐ yǒu jǐ ge Táiwān péngyǒu?
+Wǒ yǒu sān ge Táiwān péngyǒu.
+When a noun is modified by a number, a measure word is necessary in order to specify a certain quantity. The number 二 becomes 兩 when there is a measure word used. 幾(how many) is always used together with a measure word and is usually used when the amount is less than ten.
+=== slide 25 ===
+2. A：你有幾本中文書？
+B：我有五本中文書。
+Nǐ yǒu jǐ běn Zhōngwén shū?
+3. A：你們有幾個新同學？
+B：我們有兩個新同學。
+Nǐmen yǒu jǐ ge xīn tóngxué?
+I. Measure Words
+Wǒ yǒu wǔ běn Zhōngwén shū.
+Wǒmen yǒu liǎng ge xīn tóngxué.
+=== slide 26 ===
+B：___________________。
+Tā yǒu jǐ duǒ huā?
+1.A：她有幾朵花？
+B：___________________。
+Nǐ yào mǎi jǐ běn shū?
+2.A：你要買幾本書？
+=== slide 27 ===
+3. A：___________________？
+Wǒ yǒu sì běn Yīngwén shū.
+B：我有四本英文書。
+=== slide 28 ===
+S
+(Vaux)
+送
+Indirect O
+Direct O
+媽媽
+送
+我
+一個禮物。
+我
+想
+送
+她
+花。
+II. S+送+IO+DO
+1. A：你想送媽媽什麼？
+B：我想送她花。
+Nǐ xiǎng sòng māma shénme?
+Wǒ xiǎng sòng tā huā.
+送 is followed by two objects. The indirect object is ‘‘people’’; the other one is direct object. The order is ‘‘送+ indirect object + direct object.’’
+=== slide 29 ===
+2. A：你要送誰蛋糕？
+B：我要送老師蛋糕。
+Wǒ yào sòng lǎoshī dàngāo.
+3. A：你想送他什麼禮物？
+B：我想送他一本中文書。
+Nǐ xiǎng sòng tā shénme lǐwù?
+II. S+送+IO+DO
+Nǐ yào sòng shéi dàngāo?
+Wǒ xiǎng sòng tā yì běn Zhōngwén shū.
+=== slide 30 ===
+1. 一本/爸爸/他/書/送/。
+yì běn / bàba / tā / shū / sòng /
+2. 想/一個/我/她/大蛋糕/送/。
+xiǎng / yíge / wǒ / tā / dà dàngāo / sòng /
+3.英國同學/一本/送/中文書/我/。
+Yīngguó tóngxué /yì běn / sòng /Zhōngwén shū /wǒ /
+=== slide 31 ===
+1. 友美喜歡可愛的東西嗎？
+2. 一枝小鉛筆五十元嗎？
+3. 他們買什麼顏色的小鉛筆？
+Yǒuměi xǐhuān kěài de dōngxi ma?
+Yì zhī xiǎo qiānbǐ wǔshí yuán ma?
+Tāmen mǎi shénme yánsè de xiǎo qiānbǐ?
+=== slide 32 ===
+這
+zhè/
+zhèi
+我要買這本書，
+不要買那本書。
+Wǒ yào mǎi zhè běn shū,
+Det
+this
+bú yào mǎi nà běn shū.
+by Iconpro86,  Park Jisun, Robert Angle, Freepik
+from Flaticon
+=== slide 33 ===
+那
+nà/
+nèi
+Det
+that
+我要買這本書，
+不要買那本書。
+Wǒ yào mǎi zhè běn shū,
+bú yào mǎi nà běn shū.
+by Iconpro86,  Park Jisun, Robert Angle, Freepik
+from Flaticon
+=== slide 34 ===
+種
+zhǒng
+你喜歡喝哪種茶？
+Nǐ xǐhuān hē nǎ zhǒng chá?
+M
+species; kind; sort
+=== slide 35 ===
+鉛筆
+qiānbǐ
+A：你要哪種筆？
+Nǐ yào nǎ zhǒng bǐ?
+N
+pencil (M:枝 zhī)
+Wǒ yào qiānbǐ.
+B：我要鉛筆。
+by Freepik
+from Flaticon
+=== slide 36 ===
+筆
+bǐ
+A：你要哪種筆？
+Nǐ yào nǎ zhǒng bǐ?
+N
+pen (M:枝 zhī)
+B：我要鉛筆。
+Wǒ yào qiānbǐ.
+by Freepik, Jesus Chavarria
+from Flaticon
+=== slide 37 ===
+怎麼樣
+zěnmeyàng
+台灣的珍珠奶茶怎麼樣？
+Táiwān de zhēnzhū nǎichá zěnmeyàng?
+Vs
+How about?
+怎麼樣?
+=== slide 38 ===
+東西
+dōngxi
+Nǐ yào mǎi shénme dōngxi?
+N
+thing; stuff (M:個)
+你要買什麼東西？
+=== slide 39 ===
+枝
+zhī
+我有兩枝鉛筆。
+Wǒ yǒu liǎng zhī qiānbǐ.
+M
+measure word for pens
+by Freepik
+from Flaticon
+=== slide 40 ===
+塊
+kuài
+一枝筆幾塊錢？
+Yì zhī bǐ jǐ kuài qián?
+M
+measure word for money
+by andinur
+from Flaticon
+=== slide 41 ===
+錢
+qián
+一枝筆幾塊錢？
+Yì zhī bǐ jǐ kuài qián?
+N
+money
+by andinur
+from Flaticon
+=== slide 42 ===
+元
+yuán
+這本書八十元。
+Zhè běn shū bāshí yuán.
+M
+unit of money
+10
+50
+10
+10
+=== slide 43 ===
+便宜
+piányí
+A：這種蛋糕很貴嗎？
+Zhè zhǒng dàngāo hěn guì ma?
+Vs
+cheap; inexpensive
+B：是啊，這種蛋糕不便宜。
+Shì ā, zhè zhǒng dàngāo bù piányí.
+NTD$800元
+NTD$50元
+by Freepik, Iconpro86
+from Flaticon
+=== slide 44 ===
+貴
+guì
+A：這種蛋糕很貴嗎?
+Zhè zhǒng dàngāo hěn guì ma?
+Vs
+expensive
+B：是啊，這種蛋糕不便宜。
+Shì ā, zhè zhǒng dàngāo bù piányí.
+NTD$800元
+NTD$50元
+by Freepik, Iconpro86
+from Flaticon
+=== slide 45 ===
+顏色
+yánsè
+你喜歡什麼顏色?
+Nǐ xǐhuān shénme yánsè?
+N
+color
+=== slide 46 ===
+紅色
+hóngsè
+N
+red color
+A:你喜歡紅色的筆嗎？
+B:我喜歡白的。
+Nǐ xǐhuān hóngsè de bǐ ma?
+Wǒ xǐhuān bái de.
+by Iconpro86, Jesus Chavarria
+from Flaticon
+=== slide 47 ===
+紅
+hóng
+Vs
+red
+A:你喜歡紅色的筆嗎？
+B:我喜歡白的。
+Nǐ xǐhuān hóngsè de bǐ ma?
+Wǒ xǐhuān bái de.
+by Iconpro86
+from Flaticon
+=== slide 48 ===
+白色
+báisè
+N
+white color
+A:你喜歡紅色的筆嗎？
+B:我喜歡白的。
+Nǐ xǐhuān hóngsè de bǐ ma?
+Wǒ xǐhuān bái de.
+by andinur, Iconpro86, Freepik
+from Flaticon
+=== slide 49 ===
+白
+bái
+Vs
+white
+A:你喜歡紅色的筆嗎?
+B:我喜歡白的。
+Nǐ xǐhuān hóngsè de bǐ ma?
+Wǒ xǐhuān bái de.
+by andinur, Freepik
+from Flaticon
+=== slide 50 ===
+都
+dōu
+紅色的花、白色的花
+都​​很漂亮。
+Hóngsè de huā, báisè de huā
+Adv
+all; both
+dōu hěn piàoliàng.
+=== slide 51 ===
+好看
+hǎokàn
+Vs
+good-looking; beautiful; pretty
+這朵花很好看。
+Zhè duǒ huā hěn hǎokàn.
+=== slide 52 ===
+好看
+hǎokàn
+Vs
+good-looking; beautiful; pretty
+那個學生很好看。
+Nà ge xuéshēng hěn hǎokàn.
+=== slide 53 ===
+常(常)
+cháng (cháng)
+我們常常一起去圖書館。
+Wǒmen chángcháng yìqǐ qù túshūguǎn.
+Adv
+often
+星期一
+星期二
+星期三
+星期四
+星期五
+星期六
+星期日
+=== slide 54 ===
+穿
+chuān
+V
+to wear
+=== slide 55 ===
+衣服
+yīfu
+這件衣服的顏色很漂亮。
+Zhè jiàn yīfu de yánsè hěn piàoliàng.
+N
+clothes (M:件 jiàn)
+by Good Ware from Flaticon
+=== slide 56 ===
+件
+jiàn
+M
+measure word for clothes
+這件衣服的顏色很漂亮。
+Zhè jiàn yīfu de yánsè hěn piàoliàng.
+by Good Ware from Flaticon
+=== slide 57 ===
+這/那/哪
+Nu
+M
+N
+這
+(一)
+種
+筆
+那
+兩
+本
+書
+哪
+十
+個
+人？
+I. 這/那/哪 + Nu + M + N
+1. A：你喜歡喝哪種茶？
+B：我喜歡喝這種茶。
+Nǐ xǐhuān hē nǎ zhǒng chá?
+These three words mean ‘‘this’’, ‘‘that’’ and ‘‘which’’. It depends on the proximity of the nouns you are referring to. If it is close to you, use 這; if it is far, use 那.
+When the number is one, we usually omit it. When the number is two, then change it to ‘‘兩’’.
+Wǒ xǐhuān hē zhè zhǒng chá.
+=== slide 58 ===
+2. A：這四枝筆怎麼樣？
+B：這四枝筆很好看。
+Zhè sì zhī bǐ zěnmeyàng?
+3. A：這兩本中文書很新嗎？
+B：一本很新，一本不新。
+Zhè liǎng běn Zhōngwén shū hěn xīn ma?
+I. 這/那/哪 + Nu + M + N
+Zhè sì zhī bǐ hěn hǎokàn.
+Yì běn hěn xīn, yì běn bù xīn.
+=== slide 59 ===
+B：___________________
+Zhè sān jiàn yīfu piàoliàng ma?
+1. A：這三件衣服漂亮嗎？
+B：___________________
+Nà sì duǒ huā zěnmeyàng?
+2. A：那四朵花怎麼樣？
+=== slide 60 ===
+B：___________________
+Nǐ xiǎng mǎi nǎ zhǒng dōngxi?
+3. A：你想買哪種東西？
+=== slide 61 ===
+Vs
+的
+N
+便宜
+的
+東西
+II.的 as a Modifier Marker
+1.他是一個快樂的孩子。
+2.李太太有三個可愛的孩子。
+3.我喜歡漂亮的花。
+Tā shì yí ge kuàilè de háizi.
+Lǐ tàitai yǒu sān ge kěài de háizi.
+When a Vs modifies a noun, 的 can be used between them.
+(1) 的 is used between a Vs and a noun.
+Wǒ xǐhuān piàoliàng de huā.
+=== slide 62 ===
+Vs
+（的）
+N
+新
+（的）
+書
+1.你有幾個好朋友？
+2.我要買一個小蛋糕。
+3.他是我們的新同學。
+Nǐ yǒu jǐ ge hǎo péngyǒu?
+Wǒ yào mǎi yí ge xiǎo dàngāo.
+(2) 的 can be omitted.
+We often omit 的 when it is used with one-syllable Vs.
+II.的 as a Modifier Marker
+Tā shì wǒmen de xīn tóngxué.
+=== slide 63 ===
+Vs
+的
+(N)
+大
+的
+(蛋糕)
+(3) Nouns can be omitted.
+Nouns, mentioned previously, can be omitted for subsequent usage to avoid repetition; however, the 的 cannot be omitted.
+1. A：你們要買哪個蛋糕？
+B：他要買大的，我要買小的。
+Nǐmen yào mǎi nǎ ge dàngāo?
+II.的 as a Modifier Marker
+Tā yào mǎi dà de, wǒ yào mǎi xiǎo de.
+=== slide 64 ===
+2. A：你要買哪件衣服？
+B：我要買便宜的，不要買貴的。
+Nǐ yào mǎi nǎ jiàn yīfu?
+3. A：妳想買哪朵花？
+B：我想買那朵漂亮的。
+Nǐ xiǎng mǎi nǎ duǒ huā?
+Wǒ yào mǎi piányí de, bú yào mǎi guì de.
+Wǒ xiǎng mǎi nà duǒ piàoliàng de.
+II.的 as a Modifier Marker
+=== slide 65 ===
+1. A：你喜歡哪個禮物？
+B：_______________。
+2. A：你要買哪本書？
+B：_______________。
+3. A：你喜歡哪個蛋糕？（好看）
+B：_______________。
+Nǐ xǐ huān nǎge lǐwù?
+Nǐ yào mǎi nǎ běn shū?
+Nǐ xǐhuān nǎge dàngāo?      (hǎo kàn)
+=== slide 66 ===
+S
+都
+V (O) / (A) Vs
+我們
+都
+買筆。
+這兩個顏色
+都
+很好看。
+III. Expressing “Both”, “All” with 都
+1. 這兩件衣服都很漂亮。
+2. 我們都不要去他家。
+3. 他們都喜歡喝珍珠奶茶嗎？
+Tāmen dōu xǐhuān hē zhēnzhū nǎichá ma?
+Zhè liǎng jiàn yīfu dōu hěn piàoliàng.
+Wǒmen dōu bú yào qù tā jiā.
+=== slide 67 ===
+1. 枝/很/筆/貴/都/五/這/。
+zhī / hěn / bǐ / guì / dōu / wǔ / zhè/
+2. 人/是/這/個/都/我的同學/四/。
+rén / shì / zhè / ge / dōu / wǒde tóngxué / sì/
+3. 都/這種/喜歡/不/喝/他們/茶/。
+dōu / zhèzhǒng / xǐhuān / bù / hē / tāmen / chá /
+=== slide 68 ===
+1. 這個星期天是誰的生日？
+2. 他們買什麼送友美？
+3. 友美請他們吃什麼？
+Zhè ge xīngqí tiān shì shéi de shēngrì?
+Tāmen mǎi shénme sòng Yǒuměi?
+Yǒuměi qǐng tāmen chī shénme?
+=== slide 69 ===
+請
+qǐng
+他請我去他家玩。
+Tā qǐng wǒ qù tā jiā wán.
+V
+to invite; to treat
+=== slide 70 ===
+請
+qǐng
+V
+to invite; to treat
+我請他喝台灣茶。
+Wǒ qǐng tā hē Táiwān chá.
+by Iconpro86
+from Flaticon
+=== slide 71 ===
+玩
+wán
+我今天晚上要去同學家玩。
+Wǒ jīntiān wǎnshàng yào qù tóngxué jiā wán.
+V
+to play
+by Iconpro86
+from Flaticon
+=== slide 72 ===
+這些
+zhèxiē/
+zhèixiē
+Det
+these
+這些是中文書，
+那些是英文書。
+nàxiē shì Yīngwén shū.
+Zhèxiē shì Zhōngwén shū,
+中文書
+by Iconpro86, Freepik, Payungkead from Flaticon
+=== slide 73 ===
+那些
+nàxiē/
+nèixiē
+Det
+those
+這些是中文書，
+那些是英文書。
+nàxiē shì Yīngwén shū.
+Zhèxiē shì Zhōngwén shū,
+中文書
+by Iconpro86, Freepik, Payungkead from Flaticon
+=== slide 74 ===
+點心
+diǎnxīn
+甜的點心叫甜點。
+Tián de diǎnxīn jiào tiándiǎn.
+N
+snack; light refreshments
+by Iconpro86
+from Flaticon
+=== slide 75 ===
+甜點
+tiándiǎn
+甜的點心叫甜點。
+Tián de diǎnxīn jiào tiándiǎn.
+N
+dessert
+=== slide 76 ===
+甜
+tián
+甜的點心叫甜點。
+Tián de diǎnxīn jiào tiándiǎn.
+Vs
+sweet
+=== slide 77 ===
+開心
+kāixīn
+他今天很開心。
+Tā jīntiān hěn kāixīn.
+Vs
+happy
+by Freepik
+from Flaticon

@@ -1,0 +1,15 @@
+{
+  "name": "modern-chinese-interactive",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Interactive learning platform for 時代華語 Modern Chinese (Book 1 Lesson 1)",
+  "scripts": {
+    "test": "node tests/pinyin.test.js && node tests/pitch.test.js && node tests/evaluator.test.js && node tests/conversation.test.js && node tests/live.test.js && node tests/voice.test.js && node tests/lessons.test.js",
+    "start": "python -m http.server 8000"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "mpg123-decoder": "^1.0.3",
+    "pinyin-pro": "^3.26.0"
+  }
+}

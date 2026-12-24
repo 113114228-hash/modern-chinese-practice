@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Dev: mobile overflow check</title></head>
+<body>
+<!-- Developer page: loads each section in a 390px-wide frame and lists elements wider than the screen. -->
+<pre id="out"></pre>
+<script>
+// ?lesson=b1l6 checks another lesson (default Lesson 1)
+const lesson = new URLSearchParams(location.search).get("lesson") || "b1l1";
+const calls = lesson === "b1l1" ? ["?autocall=live-youmei#live", "?autocall=live-zhongming#live"] : [`?autocall=live-${lesson}#live`];
+const sections = ["overview", "vocab", "listening", "speaking", "live", ...calls, "conversation", "games", "grammar"];
+const out = document.getElementById("out");
+(async () => {
+  for (const s of sections) {
+    const f = document.createElement("iframe");
+    f.style.width = "390px"; f.style.height = "800px";
+    f.src = s.startsWith("?") ? "../index.html" + s.replace("#", `#/${lesson}/`) : `../index.html#/${lesson}/` + s;
+    document.body.appendChild(f);
+    await new Promise((r) => (f.onload = r));
+    await new Promise((r) => setTimeout(r, 800));
+    const d = f.contentDocument, W = d.documentElement.clientWidth;
+    const bad = [...d.querySelectorAll("body *")].filter((e) => e.getBoundingClientRect().right > W + 1 && ![...e.children].some((c) => c.getBoundingClientRect().right > W + 1))
+      .slice(0, 6).map((e) => `${e.tagName.toLowerCase()}.${e.className} right=${Math.round(e.getBoundingClientRect().right)}`);
+    out.textContent += `${s} (W=${W}, scrollW=${d.documentElement.scrollWidth}): ${bad.join(" | ") || "ok"}\n`;
+    f.remove();
+  }
+  out.textContent += "DONE";
+})();
+</script>
+</body></html>

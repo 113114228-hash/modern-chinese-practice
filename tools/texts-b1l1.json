@@ -1,0 +1,1389 @@
+{
+ "lessonId": "b1l1",
+ "items": [
+  {
+   "text": "新同學",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你好，我是小林友美。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "小林友美",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "李中明",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "王宜文",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "新",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "他是新同學。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "同學",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "她",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "她很漂亮。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "誰",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "她是誰？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "叫",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我叫王宜文。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "姓",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我姓王，叫宜文。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "很",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "她很可愛。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "可愛",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "新同學很可愛。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "哪",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "他是哪國人？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "國",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "妳",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "他是誰？妳知道嗎？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "知道",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "嗎",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "他是日本人嗎？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "日本",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "她是日本人。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "臺灣",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "他不是日本人，他是臺灣人。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "中國",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "他是中國人嗎？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "美國",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "他是美國人。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "英國",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "她是英國人嗎？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "漂亮",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "什麼",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "他叫什麼名字？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "名字",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "他叫什麼名字？你知道嗎？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "姓名",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "姓名：王宜文",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "呢",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我是臺灣人，你呢？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "印尼",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "印尼學生姓李，叫中明。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "喜歡",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我很喜歡臺灣。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你好",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你好，我叫王宜文。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "好",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你好嗎？我很好。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "請問",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "請問你是臺灣人嗎？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "大家",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "大家好，我是小林友美。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "朋友",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "她是我朋友。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "愛",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我愛你。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "吃",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我愛吃水果。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "水果",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "水",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我喜歡喝水。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "喝",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你愛喝什麼？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "茶",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我喜歡喝茶。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "謝謝",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "謝謝你。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "不客氣",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "謝謝你。不客氣。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "珍珠奶茶",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我愛喝珍珠奶茶。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "奶茶",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你喜歡喝奶茶嗎？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "自我介紹",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "早安",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "早安！你好嗎？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "午安",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "午安！我很好。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "晚安",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "晚安，大家！",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "他",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "是",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "不",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "人",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我們",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "先生",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "太太",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "小姐",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "忙",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "累",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "學生",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "爸爸",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "媽媽",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "王",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "李",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "高",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "宜文",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "中明",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "友美",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "小林",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "家樂",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "台",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "也",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "的",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "喔",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "對",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "覺得",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "他叫中明。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "誰姓李？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "他不是臺灣人。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "她是日本人，她不是臺灣人。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "她不姓李，她姓小林，叫小林友美。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "王先生很忙。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我們不累，王太太很累。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "高先生叫家樂嗎？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "他忙嗎？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我是日本人，你呢？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "小林小姐叫友美，李先生呢？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "王太太很累，王先生呢？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我喜歡李小姐，不喜歡王小姐。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你喜歡什麼？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我愛爸爸、媽媽。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "新同學叫什麼名字？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "新同學是哪國人？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你是哪國人？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "中明姓什麼？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "新同學姓什麼？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "友美是日本人，中明呢？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "友美喜歡台灣嗎？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你喜歡台灣嗎？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "友美愛吃什麼？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "友美愛喝什麼？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你愛吃什麼？愛喝什麼？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "友美很漂亮。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "中明姓王嗎？他不姓王，他姓李。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我是美國人，你呢？我是印尼人。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "她很累，中明不累。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "他是哪國人？他是美國人。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "她是誰？她是新同學。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "謝謝你。不客氣！",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "她是新同學。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你是臺灣人嗎？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "她不是日本人。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "請問你喜歡喝茶嗎？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "宜文，她是誰？妳知道嗎？",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "宜文，她是誰？妳知道嗎？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "她叫什麼名字？",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "她叫什麼名字？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "她姓小林，叫小林友美。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "她是哪國人？",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "她是哪國人？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "她很可愛。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "你好！",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "你好！",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "妳好！請問妳是臺灣人嗎？",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "妳好！請問妳是臺灣人嗎？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我不是臺灣人，我是日本人。你呢？",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "我不是臺灣人，我是日本人。你呢？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我是印尼人。我姓李，叫李中明。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "我是印尼人。我姓李，叫李中明。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我叫小林友美。你喜歡臺灣嗎？",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "我叫小林友美。你喜歡臺灣嗎？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我很喜歡臺灣。妳呢？",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "我很喜歡臺灣。妳呢？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我也很喜歡臺灣！",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "我也很喜歡臺灣！",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "友美是臺灣人嗎？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "中明喜歡臺灣嗎？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "大家好，我是小林友美。我是日本人。",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "大家好，我是小林友美。我是日本人。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我很喜歡臺灣，我愛喝珍珠奶茶。",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "我很喜歡臺灣，我愛喝珍珠奶茶。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "友美，妳愛吃什麼？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我愛吃水果。",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "妳喝茶嗎？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "喝，謝謝！",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "喝，謝謝！",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "不客氣。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "妳好！",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "請問你叫什麼名字？",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "你是哪國人？",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "我是美國人。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我是日本人。你喜歡臺灣嗎？",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "你愛喝什麼？",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "我愛喝茶。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我愛喝珍珠奶茶。謝謝你！",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "他是誰？你知道嗎？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "他是李中明。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "他姓什麼？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "他姓李。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "他不是日本人，他是印尼人。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "他喜歡喝什麼？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "他喜歡喝茶。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我是英國人。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你好！我是新同學。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "請問你叫什麼名字？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我姓李，叫李中明。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "我是印尼人。你呢？",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "我是美國人。你喜歡臺灣嗎？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我很喜歡臺灣。我愛吃水果，你呢？",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "我也愛吃水果。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "晚安！",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "晚安！",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我是小林友美。請問你叫什麼名字？",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "你的名字很漂亮！",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "我是日本人。你是哪國人？",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "你也是日本人！",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "喔，你是美國人。",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "喔，你是英國人。",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "喔，你是日本人。",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "喔，你是臺灣人。",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "喔，你是中國人。",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "喔，你是印尼人。",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "喔，你是法國人。",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "喔，你是德國人。",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "喔，你是韓國人。",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "喔，你是越南人。",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "喔，你是泰國人。",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "喔，你是加拿大人。",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "喔，你是澳洲人。",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "喔，你是西班牙人。",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "喔，你是墨西哥人。",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "喔，你是印度人。",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "喔，你是菲律賓人。",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "喔，你是巴西人。",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "喔，你是義大利人。",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "喔，你是俄國人。",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "喔，你是馬來西亞人。",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "喔，你是新加坡人。",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "喔，你是荷蘭人。",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "喔，你是宏都拉斯人。",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "喔，你是瓜地馬拉人。",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "喔，你是巴拉圭人。",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "喔，你是貝里斯人。",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "喔，你是海地人。",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "喔，你是史瓦帝尼人。",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "喔，你是蒙古人。",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "你喜歡臺灣嗎？",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "喔，你不喜歡臺灣。我很喜歡臺灣！",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "我也愛喝珍珠奶茶！",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "喔，你愛喝水。我愛喝珍珠奶茶！",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "喔，你愛喝咖啡。我愛喝珍珠奶茶！",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "喔，你愛喝果汁。我愛喝珍珠奶茶！",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "喔，你愛喝可樂。我愛喝珍珠奶茶！",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "喔，你愛喝牛奶。我愛喝珍珠奶茶！",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "你愛吃什麼？",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "我也愛吃水果！",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "喔，你愛吃水果。",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "喔，你愛吃牛肉麵。",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "喔，你愛吃滷肉飯。",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "喔，你愛吃小籠包。",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "喔，你愛吃臭豆腐。",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "喔，你愛吃蛋糕。",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "喔，你愛吃巧克力。",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "喔，你愛吃雞肉。",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "喔，你愛吃牛肉。",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "喔，你愛吃魚。",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "喔，你愛吃麵。",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "喔，你愛吃飯。",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "謝謝你！",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "晚安！",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "你好！我是李中明。你知道她是誰嗎？",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "她是新同學，她叫小林友美。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "很好！她是新同學，她叫小林友美。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "她是新同學，她叫小林友美。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "很好！她是日本人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "她不是美國人，她是日本人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "她不是英國人，她是日本人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "她不是臺灣人，她是日本人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "她不是中國人，她是日本人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "她不是印尼人，她是日本人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "她不是法國人，她是日本人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "她不是德國人，她是日本人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "她不是韓國人，她是日本人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "她不是越南人，她是日本人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "她不是泰國人，她是日本人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "她不是加拿大人，她是日本人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "她不是澳洲人，她是日本人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "她不是西班牙人，她是日本人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "她不是墨西哥人，她是日本人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "她不是印度人，她是日本人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "她不是菲律賓人，她是日本人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "她不是巴西人，她是日本人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "她不是義大利人，她是日本人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "她不是俄國人，她是日本人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "她不是馬來西亞人，她是日本人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "她不是新加坡人，她是日本人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "她不是荷蘭人，她是日本人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "她不是宏都拉斯人，她是日本人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "她不是瓜地馬拉人，她是日本人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "她不是巴拉圭人，她是日本人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "她不是貝里斯人，她是日本人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "她不是海地人，她是日本人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "她不是史瓦帝尼人，她是日本人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "她不是蒙古人，她是日本人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "她是日本人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "她可愛嗎？",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "她不可愛嗎？我覺得她很可愛！",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "對，她很可愛，也很漂亮！",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "我是印尼人，你呢？",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "你也是印尼人！",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "喔，你是美國人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "喔，你是英國人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "喔，你是日本人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "喔，你是臺灣人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "喔，你是中國人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "喔，你是印尼人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "喔，你是法國人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "喔，你是德國人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "喔，你是韓國人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "喔，你是越南人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "喔，你是泰國人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "喔，你是加拿大人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "喔，你是澳洲人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "喔，你是西班牙人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "喔，你是墨西哥人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "喔，你是印度人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "喔，你是菲律賓人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "喔，你是巴西人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "喔，你是義大利人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "喔，你是俄國人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "喔，你是馬來西亞人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "喔，你是新加坡人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "喔，你是荷蘭人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "喔，你是宏都拉斯人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "喔，你是瓜地馬拉人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "喔，你是巴拉圭人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "喔，你是貝里斯人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "喔，你是海地人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "喔，你是史瓦帝尼人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "喔，你是蒙古人。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "你喜歡喝茶嗎？",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "我很喜歡喝茶。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "喔，你不喜歡喝茶。我很喜歡！",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "我也喜歡喝茶！",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "謝謝你！晚安！",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "不客氣，晚安！",
+   "voice": "zh-TW-HsiaoChenNeural"
+  }
+ ]
+}

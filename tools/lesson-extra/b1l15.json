@@ -1,0 +1,66 @@
+{
+ "titleEn": "The Twelve Zodiac Animals",
+ "titlePinyin": "Shí'èr shēngxiào",
+ "models": {
+  "你開著燈睡覺還是關著燈睡覺？": "我關著燈睡覺。"
+ },
+ "en": {
+  "這課的課文很有意思，我很喜歡。": "This lesson's text is really interesting; I like it a lot.",
+  "華人用十二生肖代表每一年。": "Chinese people use the twelve zodiac animals to represent each year.",
+  "他手裡拿著禮物，在學校門口等著女朋友。": "Holding a present, he's waiting for his girlfriend at the school gate.",
+  "我記得去年跟幾個朋友一起打過籃球，真好玩。": "I remember playing basketball with a few friends last year — so much fun.",
+  "最近感冒的人很多，大人、小孩都應該多注意身體。": "Many people have colds lately; adults and kids should take care of their health.",
+  "黑板上畫著一條河、一個湖，學生們還想畫一些山和房子。": "A river and a lake are drawn on the blackboard; the students also want to draw mountains and houses.",
+  "他跑得很快，如果跟他比賽，我沒有機會贏，一定會輸。": "He runs fast; if I race him I have no chance of winning — I'll definitely lose.",
+  "公園的音樂晚會快要開始了，可不可以請你們幫我排那些椅子？": "The music evening in the park is about to start. Could you help me set out those chairs?",
+  "我同事說那家店的麵包很好吃，大人、小孩都喜歡，很受歡迎。": "My coworker says that shop's bread is delicious — adults and kids love it; it's very popular.",
+  "我一看書，就想睡覺。": "As soon as I read, I want to sleep.",
+  "大家聽著，明天一定要準時到。": "Listen, everyone: be sure to arrive on time tomorrow.",
+  "我們關著門上課。": "We have class with the door closed.",
+  "你開著燈睡覺還是關著燈睡覺？": "Do you sleep with the light on or off?",
+  "我們今天要學第十五課，老師會給我們介紹十二生肖。": "Today we're studying Lesson 15; the teacher will introduce the twelve zodiac animals.",
+  "她很喜歡小動物，想要有一隻小狗。": "She loves small animals and wants a puppy.",
+  "同學們，現在請打開課本，我們看第十五課。": "Class, please open your textbooks to Lesson 15.",
+  "華人和日本人都有十二生肖，十二生肖的動物也一樣嗎？": "Both Chinese and Japanese people have the twelve zodiac animals. Are the animals the same?",
+  "大家都覺得做這個菜不難，很簡單。": "Everyone thinks this dish isn't hard to make — it's simple.",
+  "明天我要跟朋友去參加跨年活動，我還沒跟父母講這件事。": "Tomorrow I'm going to a New Year's Eve event with friends, and I haven't told my parents yet.",
+  "他在跟家人談事情，已經講了三十分鐘的話了。": "He's talking things over with his family and has been talking for thirty minutes.",
+  "我只參加過籃球比賽，其他運動比賽我都沒有經驗。": "I've only played in basketball games; I have no experience with other sports competitions.",
+  "他看著窗戶外面，想著他的女朋友。": "He's looking out the window, thinking about his girlfriend.",
+  "我關著燈睡覺。": "I sleep with the light off.",
+  "我屬狗。": "I was born in the Year of the Dog.",
+  "我很喜歡小動物。": "I really like small animals.",
+  "我參加過籃球比賽。": "I've played in basketball games.",
+  "我喜歡唱歌。": "I like singing."
+ },
+ "talk": [
+  {
+   "q": "你屬什麼？",
+   "qpy": "Nǐ shǔ shénme?",
+   "en": "What is your zodiac animal?",
+   "a": "我屬狗。",
+   "apy": "Wǒ shǔ gǒu."
+  },
+  {
+   "q": "你喜歡小動物嗎？",
+   "qpy": "Nǐ xǐhuān xiǎo dòngwù ma?",
+   "en": "Do you like small animals?",
+   "a": "我很喜歡小動物。",
+   "apy": "Wǒ hěn xǐhuān xiǎo dòngwù."
+  },
+  {
+   "q": "你參加過什麼比賽？",
+   "qpy": "Nǐ cānjiā guò shénme bǐsài?",
+   "en": "What competitions have you taken part in?",
+   "a": "我參加過籃球比賽。",
+   "apy": "Wǒ cānjiā guò lánqiú bǐsài."
+  },
+  {
+   "q": "你喜歡唱歌還是跳舞？",
+   "qpy": "Nǐ xǐhuān chànggē háishì tiàowǔ?",
+   "en": "Do you prefer singing or dancing?",
+   "a": "我喜歡唱歌。",
+   "apy": "Wǒ xǐhuān chànggē."
+  }
+ ]
+}

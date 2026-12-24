@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>smoke</title></head>
+<body><pre id="out">running</pre>
+<script>
+// Opens every lesson × section in an iframe and reports JS errors and empty pages.
+// Serve the project over http (python -m http.server) and open tests/smoke.html.
+const ids = ["b1l0","b1l1","b1l2","b1l3","b1l4","b1l5","b1l6","b1l7","b1l8","b1l9","b1l10","b1l11","b1l12","b1l13","b1l14","b1l15","b1l16"];
+const sections = ["overview","vocab","listening","speaking","live","conversation","games","grammar"];
+const out = document.getElementById("out"), lines = [];
+const jobs = ids.flatMap((id) => sections.map((s) => [id, s]));
+let errors = 0;
+function run(i) {
+  if (i >= jobs.length) { out.textContent = `DONE errors=${errors}\n` + lines.join("\n"); return; }
+  const [id, s] = jobs[i];
+  const f = document.createElement("iframe");
+  f.style.width = "1000px"; f.style.height = "700px";
+  f.src = `../index.html#/${id}/${s}`;
+  const errs = [];
+  f.onload = () => {
+    f.contentWindow.addEventListener("error", (e) => errs.push(e.message));
+    f.contentWindow.addEventListener("unhandledrejection", (e) => errs.push("rejection: " + (e.reason && e.reason.message)));
+    setTimeout(() => {
+      const main = f.contentDocument.getElementById("main");
+      const text = main ? main.innerText.trim() : "";
+      const nav = [...f.contentDocument.querySelectorAll("#nav a")].map((a) => a.getAttribute("href").split("/")[2]).join(",");
+      // open the first game/conversation card to exercise more code
+      let extra = "";
+      try {
+        const card = f.contentDocument.querySelector(".game-grid button, .game-grid .game-card, .partner-grid button, .partner-grid .card");
+        if (card && (s === "games" || s === "conversation")) { card.click(); extra = " clicked"; }
+      } catch (e) { errs.push("click: " + e.message); }
+      setTimeout(() => {
+        const bad = errs.length || text.length < 40;
+        if (bad) errors++;
+        lines.push(`${bad ? "✗" : "✓"} ${id}/${s}: ${text.length} chars${extra}; nav=${nav}${errs.length ? " ERR " + errs.join(" | ") : ""}`);
+        f.remove(); run(i + 1);
+      }, 300);
+    }, 900);
+  };
+  document.body.appendChild(f);
+}
+// catch errors thrown during the iframe's initial script run as well
+window.addEventListener("message", () => {});
+run(0);
+</script></body></html>

@@ -1,0 +1,2597 @@
+{
+ "lessonId": "b1l13",
+ "items": [
+  {
+   "text": "用手機上網",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你好，我是小林友美。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "小林友美",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "李中明",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "王宜文",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "喂",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "喂，請問王宜文小姐在嗎？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "郵件",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "剛剛",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我剛剛在學校附近看到中明。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "網址",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "這是博物館的網址，你可以先看看。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "帶",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我生病了，媽媽今天要帶我去醫院看醫生。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "參觀",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "老闆今天帶我去參觀了一家工廠。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "網站",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "學校的網站上有很多學生寫的文章。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "地址",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你知道他家的地址嗎？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "往",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "右",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我往右看，看到了一間很漂亮的房子。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "左",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "轉",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你先往左轉，再往右轉，就到那家餐廳了。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "門口",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我明天早上十點會在學校門口等你。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "見",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我們明天晚上八點見。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "晚",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "現在很晚了，你應該去睡覺了。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "早",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "現在十點了，不早了，我想回家了。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "不好意思",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "不好意思，我遲到了。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "就要",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "他下個月就要回國了，我想送他一些小禮物。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "介紹",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "他今天給我介紹了一個新朋友。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "進去",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "他們在裡面談話，你現在不要進去。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "進來",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "外面很冷，請進來吧！",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "安靜",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "圖書館裡的人都在看書，很安靜。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "大聲",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "兒子跟女兒都在睡覺，你不要說得太大聲。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "聲音",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "馬上",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我問了他一個問題，他馬上就回答了。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "歷史",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "故事",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我看過很多有趣的歷史故事。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "數學",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "這幾個數學問題我都不懂，不知道怎麼算。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "科學",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "語言和科學我都很喜歡。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "展",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "下個月有個很大的電腦展，你要跟我去看看嗎？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "出",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我出了捷運站，就看到那家銀行了。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "方向",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "這是往博物館的方向嗎？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "過",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我們要過馬路，到對面去坐公車。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "第",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "十字路口",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "路口",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你往前走，過第二個十字路口，就到了。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "壞",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "他不是壞人，你不要怕他。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "世界",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "世界很大，沒去過的地方我都想去。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "生活",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我在台灣的生活不錯，很喜歡這裡，也有很多好朋友。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "忘了",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你不要忘了告訴他明天有考試。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "世界上",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你知道現在世界上有多少人嗎？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "老師",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "學生",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "他",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "是",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你們",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我們",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "他們",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "人",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "不",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "先生",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "小姐",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "太太",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "新",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "同學",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "她",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "誰",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "叫",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "姓",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "很",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "可愛",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "哪",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "國",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "妳",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "知道",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "嗎",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "日本",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "臺灣",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "中國",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "美國",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "英國",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "漂亮",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "什麼",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "名字",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "姓名",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "呢",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "印尼",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "喜歡",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你好",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "好",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "請問",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "大家",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "朋友",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "愛",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "吃",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "水果",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "水",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "喝",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "茶",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "謝謝",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "不客氣",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "珍珠奶茶",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "奶茶",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "自我介紹",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "早安",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "午安",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "晚安",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "忙",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "累",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "爸爸",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "媽媽",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "王",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "李",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "高",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "宜文",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "中明",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "友美",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "小林",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "家樂",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "台",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "也",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "的",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "喔",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "對",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "覺得",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "幾",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "點",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "點鐘",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "現在",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "去",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "學校",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "孩子",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "今天",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "星期",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "月",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "號",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "日",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "星期天",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "早上",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "有",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "沒",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "課",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "圖書館",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "中午",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "回",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "家",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "家人",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "下午",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "上午",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "下課",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "上課",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "分",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "幾點鐘",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "明天",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "昨天",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "週末",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "要",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "來",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "啊",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "生日",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "快樂",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "晚上",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "問題",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "沒問題",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "明天見",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "再見",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "做",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "歲",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "起床",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "午飯",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "早飯",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "晚飯",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "飯",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "做飯",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "睡覺",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "買",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "想",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "送",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "個",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "看",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "兩",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "本",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "中文",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "英文",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "一些",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "朵",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "和",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "大",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "小",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "一起",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "這",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "那",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "種",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "怎麼樣",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "枝",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "塊",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "錢",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "元",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "便宜",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "貴",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "顏色",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "紅色",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "紅",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "白色",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "白",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "都",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "好看",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "常",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "穿",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "件",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "請",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "玩",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "這些",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "那些",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "點心",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "甜點",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "甜",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "開心",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "咖啡",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "還是",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "天氣",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "熱",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "冷",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "飲料",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "餓",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "渴",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "太",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "多",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "少",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "麵",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "好吃",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "好喝",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "最",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "賣",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "牛肉麵",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "碗",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "杯",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "瓶",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "女",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "男",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "位",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "紅茶",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "綠茶",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "綠色",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "給",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "一共",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "多少",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "百",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "千",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "萬",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "零",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "找錢",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "您",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "夏天",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "春天",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "秋天",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "有的",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "每",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "天",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "哪裡/哪兒",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "聽",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "音樂",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "下午茶",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "不錯",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "咖啡廳",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "那裡/那兒",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "冰淇淋",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "巧克力",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "半",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "吧",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "有空",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "沒空",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "跟",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "可是",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "間",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "棟",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "裡",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "外",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "上",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "哥哥",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "姐姐/姊姊",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "弟弟",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "妹妹",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "下",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "旁邊",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "後",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "幫",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "找",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "家具",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "窗戶",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "門",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "曬太陽/晒太陽",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "太陽",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "打",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "網球",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "球",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "籃球",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "棒球",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "足球",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "踢",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "海邊",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "海",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "山",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "風景",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "游泳",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "會",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "得",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "跑步",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "跑",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "慢",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "快",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "說",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "說話",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "部",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "有趣",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "有點",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "休息",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "上網",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "支",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "應該",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "運動",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "可以",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "騎",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "輛",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "只",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "後天",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "前天",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "聽說",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "不要",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "興趣",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "學",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "學習",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "唱歌",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "首",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "跳舞",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "畫畫",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "平常",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "有時候",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "比賽",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "真",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "高興",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "怎麼",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "到",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "韓國",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "等",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "坐",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "捷運/地鐵",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "火車",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "上車",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "下車",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "遠",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "近",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "從",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "走路",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "走",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "先",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "了",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "條",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "地方",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "附近",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "寄",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "封",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "信封",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "市場",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "一定",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "又",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "方便",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "舒服",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "藍",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "藍色",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "開車",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "司機",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "車站",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "站",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "架",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "飛",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "起飛",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "去年",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "年",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "今年",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "明年",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "牌子",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "因為",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "有名",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "所以",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "為什麼",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "百貨公司",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "難",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "容易",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "最近",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "胖",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "瘦",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "矮",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "公斤",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "斤",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "怕",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "時間",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "黃色",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "黃",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "流行",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "短",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "長",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "雙",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "黑色",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "黑",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "樓",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "樓下",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "樓上",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "快要",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "關",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "開",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "電梯",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "樓梯",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "沒關係",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "對不起",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "年輕",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "老",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "女生",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "男生",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "舊",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "意思",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "懂",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "教",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "真的",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "問",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "非常",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "聰明",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "在",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "書法",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "宿舍",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "功課",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "作業",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "再",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "對面",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "中間",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "能",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "用",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "班",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "禮拜",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "別的",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "別人",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "比較",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "也許",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "希望",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "期中考",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "學期",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "開始",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "華語",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "寫",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "練習",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "日文",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "讀書",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "讀",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "進步",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "緊張",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "考",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "感冒",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "請假",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "發燒",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "醫生",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "醫院",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "戴",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "口罩",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "洗",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "手",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "手指",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "生病",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "注意",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "身體",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "蘋果",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "香蕉",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "咳嗽/咳",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "頭",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "頭髮",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "痛",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "鼻子",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "嘴",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "臉",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "耳朵",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "眼睛",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "眼鏡",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "肚子",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "乾淨",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "藥",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "記得",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "就",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "不舒服",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "打電話",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "接電話",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "電話",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "號碼",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "擔心",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "告訴",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "忘記",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "好了",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "認識",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "已經",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "看到",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "文章",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "然後",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "留言",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "回答",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "聊天",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "差不多",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "聊",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "見面",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "還沒",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "還",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "以前",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "以後",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "經驗",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "這樣",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "奇怪",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "辦法",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "幫忙",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "打算",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "可能",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "約",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "但是",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "網路",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "菜單",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "特別",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "點菜",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "盤子",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "照相",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "照",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "照相機",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "心情",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "出去",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "機會",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "參加",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "當",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "護理師/護士",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "記者",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "銀行",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "畢業",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "公司",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "老闆/老板",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "準時",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "上班",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "下班",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "麵包",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "辛苦",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "而且",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "同事",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "成績",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "夠",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "遲到",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "準備",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "分鐘",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "節目",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "父母",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "父親",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "母親",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "兒子",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "女兒",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "談",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "談話",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "自己",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "結婚",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "辦公室",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "工廠",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "工人",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "他週末常去打打球、看看電影。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我平常有空的時候，都在家上上網、玩玩手機。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "媽媽最近心情不太好，我們應該多跟她說說話。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "上班的休息時間，我常跟同事一起喝喝咖啡、聊聊天。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我也看過，真的很有趣。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你下課以後，常常做什麼？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我們可以去百貨公司做什麼？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "中國字應該從左往右寫，韓國字呢？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "從我房間的窗戶往外看，就可以看到漂亮的風景。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "從這裡往最高的那棟房子走，你會看到兩家百貨公司。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "九點開始上班，可是我每天都八點半就到公司了。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我今天很早就到學校來了。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你今天是幾點到的？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "那我知道了，真謝謝你！",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "他的女朋友明天就要來了，他非常開心。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "電影馬上就要開始了，他怎麼還沒來？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "圖書館就要關了，你現在去也許太晚了。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你明天要上課上幾個鐘頭？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我明天要上課上三個鐘頭。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我明天要開六個小時的車，我想先去睡覺。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "開六個小時的車一定會很累，你去睡吧。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我弟弟很愛玩手機，每天差不多玩五個小時。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "玩五個小時的手機！時間太長了！",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "聽說那個博物館不太遠，只要坐五分鐘的捷運。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "是啊，如果你想走路去也可以，走二十分鐘的路就到了。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "國安和中明什麼時候要去參觀博物館？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "國安為什麼要寄這封電子郵件給中明？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "國安為什麼要中明準時到？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "鐘",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "三",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "八",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "面",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "語",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "言",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "博",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "物",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "館",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "試",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你今天是幾點到的？",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "我明天要上課上三個鐘頭。",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "開六個小時的車一定會很累，你去睡吧。",
+   "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+   "text": "我弟弟很愛玩手機，每天差不多玩五個小時。",
+   "voice": "zh-TW-YunJheNeural"
+  },
+  {
+   "text": "我下課以後，常常去打球。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我今天是八點到的。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我知道他家的地址。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你每天用手機上網嗎？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我每天用手機上網。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你喜歡去博物館參觀嗎？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我喜歡去博物館參觀。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你有空的時候，都做什麼？",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "我有空的時候，都上上網、看看電影。",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "你好！",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "謝謝你！再見！",
+   "voice": "zh-TW-HsiaoChenNeural"
+  },
+  {
+   "text": "再見！",
+   "voice": "zh-TW-HsiaoChenNeural"
+  }
+ ]
+}
